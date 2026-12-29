@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["I I", "I I"],
+  "key": {"I": {"item":"mcmod:increment_iii"}},
+  "result": {"id":"mcmod:increment_boots_iii","count":1}
+}

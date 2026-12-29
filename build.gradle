@@ -1,0 +1,121 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.152'
+    id 'idea'
+}
+
+version = mod_version
+group = mod_group_id
+base.archivesName = mod_id
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.11.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('test', Test).configure {
+    useJUnitPlatform()
+}
+
+// 只给本机的测试客户端使用，可在 local.properties 中留空。
+def localSettings = new Properties()
+if (file('local.properties').isFile()) {
+    file('local.properties').withReader('UTF-8') { localSettings.load(it) }
+}
+
+sourceSets.main.resources {
+    srcDir 'src/generated/resources'
+    exclude '**/.cache/**', '**/*.bbmodel'
+}
+
+neoForge {
+    version = project.neo_version
+    parchment {
+        minecraftVersion = project.minecraft_version
+        mappingsVersion = '2024.11.17'
+    }
+    runs {
+        client {
+            client()
+            if (project.hasProperty('meridian')) {
+                programArguments.addAll '--quickPlaySingleplayer', 'FromDust-Meridian'
+            } else if (project.hasProperty('armory')) {
+                programArguments.addAll '--quickPlaySingleplayer', 'FromDust-Armory'
+            } else if (project.hasProperty('outpost')) {
+                programArguments.addAll '--quickPlaySingleplayer', 'FromDust-Outpost'
+            } else if (project.hasProperty('trailhead')) {
+                programArguments.addAll '--quickPlaySingleplayer', 'FromDust-Start'
+            } else if (project.hasProperty('showcase')) {
+                programArguments.addAll '--quickPlaySingleplayer', 'FromDust-Factory'
+            }
+            if (localSettings.clientSocksPort) {
+                programArguments.addAll '--proxyHost', '127.0.0.1', '--proxyPort', localSettings.clientSocksPort
+            }
+        }
+        server {
+            server()
+            gameDirectory = project.file('run-server')
+            programArgument '--nogui'
+        }
+        data {
+            data()
+            gameDirectory = project.file('run-data')
+            programArguments.addAll '--mod', project.mod_id, '--all',
+                    '--output', file('src/generated/resources').absolutePath,
+                    '--existing', file('src/main/resources').absolutePath
+        }
+    }
+    mods {
+        "${mod_id}" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+def generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    def values = [mod_id: mod_id, mod_name: mod_name, mod_version: mod_version,
+                  mod_authors: mod_authors, mod_license: mod_license,
+                  minecraft_version: minecraft_version, neo_version: neo_version]
+    inputs.properties values
+    filteringCharset = 'UTF-8'
+    expand values
+    from 'src/main/templates'
+    into layout.buildDirectory.dir('generated/sources/modMetadata')
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+tasks.named('jar', Jar).configure {
+    from(['LICENSE', 'NOTICE.txt', 'TEMPLATE_LICENSE.txt']) {
+        into 'META-INF'
+    }
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+// Only the redistributable project. Keep local settings, game profiles and editor caches out.
+tasks.register('sourceZip', Zip) {
+    group = 'distribution'
+    description = 'Package the buildable mod, music editor, examples and license texts.'
+    archiveFileName.set("FromDust-${mod_version}-source.zip")
+    destinationDirectory.set(layout.buildDirectory.dir('distributions'))
+    from(layout.projectDirectory) {
+        include '.gitattributes', '.gitignore', 'README.md', 'GUIDE.md', 'CONTRIBUTING.md', 'LICENSE', 'NOTICE.txt', 'TEMPLATE_LICENSE.txt'
+        include 'build.gradle', 'settings.gradle', 'gradle.properties', 'gradlew', 'gradlew.bat', 'gradle/**'
+        include 'src/**', 'tools/**', 'docs/**', 'demo/FromDust-*.zip', '*.bat'
+        exclude '**/.cache/**', '**/__pycache__/**', '**/*.pyc', '**/*.pyo', '**/local.properties'
+        exclude '**/.env', '**/.env.*', '**/*.key', '**/*.pem', '**/*.p12', '**/*.jks', '**/*.log'
+        filesMatching('gradlew') { permissions { unix('rwxr-xr-x') } }
+    }
+    includeEmptyDirs = false
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+idea.module.downloadSources = true

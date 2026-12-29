@@ -1,0 +1,24 @@
+{
+  "parent": "mcmod:compass",
+  "display": {
+    "icon": {
+      "id": "minecraft:obsidian",
+      "count": 1
+    },
+    "title": {
+      "translate": "mcmod.deed.nether"
+    },
+    "description": {
+      "translate": "mcmod.desc.nether"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "step": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "parent": "mcmod:ii",
+  "display": {
+    "icon": {
+      "id": "mcmod:increment_iii",
+      "count": 1
+    },
+    "title": {
+      "translate": "mcmod.deed.iii"
+    },
+    "description": {
+      "translate": "mcmod.desc.iii"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "step": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

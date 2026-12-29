@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mcmod:increment_shovel_i",
+    "mcmod:increment_shovel_ii",
+    "mcmod:increment_shovel_iii",
+    "mcmod:final_shovel"
+  ]
+}

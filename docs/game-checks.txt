@@ -1,0 +1,227 @@
+From Dust 0.10.2 | MC 1.21.1 | NeoForge 21.1.132 | Java 21
+Zwit | PolyForm-Noncommercial-1.0.0
+JAR SHA-256 9dad2d670bf916d10c744e4de10feb6323059c0b6bcd1814519e597481c37470
+JUnit 28 passed, 0 skipped, 0 failed
+
+[score_check]
+PASS tabs, per-cue mix, undo and reload
+PASS silent transport, seek, pause, resume, live volume and loop
+PASS WAV, MP3, FLAC and Ogg imports, mono resample and Vorbis passthrough
+PASS backup, project and preview pack, other sounds preserved
+PASS restore to preview, apply and reopen
+PASS stale editor and foreign pack refused, locked-file rollback
+
+[piano_check]
+PASS prepare unedited audio exact, MIDI round-trip and instrument render 267 notes
+PASS battle unedited audio exact, MIDI round-trip and instrument render 1030 notes
+PASS finale unedited audio exact, MIDI round-trip and instrument render 1375 notes
+PASS original mix pitch edit at 14 s and unchanged audio outside edited region
+PASS sequential and fractional cuts, crossing notes and exact MIDI duration
+PASS range drag, numeric cut of bars 5 through 8, 80 to 70 seconds, rollback and redo
+PASS draw, drag, resize, velocity, duplicate, transpose octave, delete, undo and redo
+PASS box select, copy to new track, instrument, gain, solo, mute, tempo and mix
+PASS isolated note instrument change, undo and cello/guitar location markers
+PASS cue tabs, 14s/50s locations, A/B listening, range looping, pause and reset
+PASS save, history, reopen and MIDI/JSON/WAV/Ogg exports independent of game
+PASS apply exactly one cue, automatic backup, optional pack, restore master and reopen projects
+
+[arrangement_check]
+PASS prepare 80 s 7 layers 516 notes, MIDI, levels, loop edges, mutes
+PASS battle entries [0.0, 7.5, 15.0, 22.5, 30.0, 37.5]
+PASS battle 60 s 8 layers 1038 notes, MIDI, levels, loop edges, mutes
+PASS finale entries [0.0, 3.75, 7.5, 11.25, 22.5, 30.0]
+PASS finale 60 s 8 layers 1459 notes, MIDI, levels, loop edges, mutes
+PASS 12 editable tracks with percussion and melody channel separation
+PASS single-line themes open in their own tabs and undo restores the arrangement
+PASS editor defaults, navigation, split, undo, A/B playback, cuts, version switch, save, re-open and single-cue write to sandbox
+
+[Game audio]
+DUST_CHECK stage 1
+DUST_CHECK world check-score-1798554415770
+DUST_CHECK ready BlockPos{x=8, y=-60, z=7} gui 400x240 grabbed false
+DUST_CHECK stage 2
+DUST_CHECK test output [No Output]
+DUST_CHECK ok isolated null audio device
+DUST_CHECK ok paid powers before the ritual
+DUST_CHECK ok in the shared domain
+DUST_CHECK ok ordinary right click places without auto-start
+DUST_CHECK ok right-click opens trial and consumes exactly one core
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.5
+DUST_CHECK mixer mcmod:music.meridian.prepare selected=true phase=1 time=5977 tick=66 starts=1 channels=[mcmod:music.meridian.prepare] volumes=0.4/1.0
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+DUST_CHECK ok one personal final boss
+DUST_CHECK ok five-minute reset and no carried skills 5970
+DUST_CHECK ok wallet and all equipment sealed
+DUST_CHECK ok frozen balance and no inventory data leaks
+DUST_CHECK ok sleep immunity
+DUST_CHECK ok normal building and plot ownership in trial
+DUST_CHECK ok transmission reset to x1
+DUST_CHECK ok physical crafting table by landing
+DUST_CHECK ok works without any factory
+DUST_CHECK ok autosave stores original progress for crash recovery
+DUST_CHECK ok saved bag and refined sword are lossless
+DUST_CHECK ok four final echoes
+DUST_CHECK ok owner defeated entity.mcmod.clock_echo 5
+DUST_CHECK ok owner defeated entity.mcmod.trial_hunter 5
+DUST_CHECK ok owner defeated entity.mcmod.clock_echo 5
+DUST_CHECK ok owner defeated entity.mcmod.clock_shard 5
+DUST_CHECK ok last echo wakes clock before music change
+DUST_CHECK stream mcmod:music.meridian.battle gain 0.66
+DUST_CHECK mixer mcmod:music.meridian.battle selected=true phase=1 time=0 tick=106 starts=2 channels=[mcmod:music.meridian.battle] volumes=0.4/1.0
+DUST_CHECK ok one music stream mcmod:music.meridian.battle after 2 trial starts
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.5
+DUST_CHECK mixer mcmod:music.meridian.prepare selected=true phase=2 time=1179 tick=135 starts=3 channels=[mcmod:music.meridian.prepare] volumes=0.4/1.0
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 3 trial starts
+DUST_CHECK ok music slider mutes the trial
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.5
+DUST_CHECK mixer mcmod:music.meridian.prepare selected=true phase=2 time=1139 tick=185 starts=4 channels=[mcmod:music.meridian.prepare] volumes=0.4/1.0
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 4 trial starts
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.5
+DUST_CHECK mixer mcmod:music.meridian.prepare selected=true phase=2 time=1099 tick=225 starts=5 channels=[mcmod:music.meridian.prepare] volumes=0.4/1.0
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 5 trial starts
+DUST_CHECK ok music resumes streaming on resource reload
+DUST_CHECK stream mcmod:music.meridian.finale gain 0.7
+DUST_CHECK mixer mcmod:music.meridian.finale selected=true phase=2 time=0 tick=254 starts=6 channels=[mcmod:music.meridian.finale] volumes=0.4/1.0
+DUST_CHECK ok one music stream mcmod:music.meridian.finale after 6 trial starts
+DUST_CHECK ok trial exits during second track
+DUST_CHECK stream minecraft:music.game gain 1.0
+DUST_CHECK ok one physical music channel throughout all switches and reload
+DUST_CHECK ok no trial music after exit
+DUST_CHECK ok vanilla music selection restored
+DUST_CHECK PASS score
+
+[Dedicated server]
+DUST_SERVER PASS personal trial wallets, phase reset, manual full offhand pack and bulk rewards
+DUST_SERVER PASS personal monster scaling
+DUST_SERVER PASS independent inventory transactions
+DUST_SERVER PASS creative and survival wallets, cooldown, overflow, both trial phases and spectators
+DUST_SERVER PASS ruined portal exact target and fallbacks
+DUST_SERVER PASS individual unlocks and upkeep
+DUST_SERVER PASS 36864 unique plot chunks
+DUST_SERVER PASS four server-authoritative telegraphs
+DUST_SERVER PASS independent compass history and core binding
+DUST_SERVER PASS machine ownership, final pack collection and radius
+
+[check-armory]
+PACKAGED confirm disposable old map backup and load
+PACKAGED ok non-op survival
+PACKAGED ok valid slot 6
+PACKAGED ok equipped full II armor + 8 production lines
+PACKAGED ok 3 backpack tiers
+PACKAGED ok 8 working lines and matching owners, 303 items
+PACKAGED ok 27 pieces of gear
+PACKAGED ok server chunk still cut after import
+PACKAGED ok armory kit, key, food, bag page 8
+PACKAGED ok client sync stored cuts
+PACKAGED ok M switches 3 by 3
+PACKAGED ok G works in armory
+PACKAGED ok K opens abilities
+PACKAGED ok unlocked night vision starts off
+PACKAGED ok Alt opens radial wheel
+PACKAGED ok one tier III batch credits exactly 32 XP in player HUD
+PACKAGED ok actual G recipe used two diamonds from last page
+PACKAGED ok 8 working lines and matching owners, 331 items
+PACKAGED ok stock rises while wearing tier II
+PACKAGED ok key equipped on client
+PACKAGED ok one use starts the moving boundary
+PACKAGED ok one use enters freshly added dimension
+PACKAGED ok all 8 transferred and no original chest removed
+PACKAGED ok dimension registered for old world
+PACKAGED ok 8 client-visible mills on new island
+PACKAGED ok domain return from old save
+PACKAGED PASS mode 6
+
+[check-meridian]
+PACKAGED confirm disposable old map backup and load
+PACKAGED ok non-op survival
+PACKAGED ok valid slot 8
+PACKAGED ok saved demo is inside its own factory
+PACKAGED ok ready core and materials for a second attempt
+PACKAGED ok owner BlockPos{x=-11, y=66, z=-1}
+PACKAGED ok owner BlockPos{x=-11, y=66, z=-6}
+PACKAGED ok owner BlockPos{x=-11, y=66, z=-2}
+PACKAGED ok owner BlockPos{x=-11, y=66, z=-7}
+PACKAGED ok owner BlockPos{x=-11, y=66, z=-8}
+PACKAGED ok owner BlockPos{x=-11, y=66, z=-3}
+PACKAGED ok owner BlockPos{x=-11, y=66, z=-4}
+PACKAGED ok owner BlockPos{x=-11, y=66, z=-5}
+PACKAGED ok owner BlockPos{x=-11, y=66, z=17}
+PACKAGED ok owner BlockPos{x=-11, y=66, z=22}
+PACKAGED ok owner BlockPos{x=-11, y=66, z=20}
+PACKAGED ok owner BlockPos{x=-11, y=66, z=21}
+PACKAGED ok owner BlockPos{x=-11, y=66, z=16}
+PACKAGED ok owner BlockPos{x=-11, y=66, z=19}
+PACKAGED ok owner BlockPos{x=-11, y=66, z=18}
+PACKAGED ok owner BlockPos{x=-11, y=66, z=23}
+PACKAGED ok owner BlockPos{x=8, y=66, z=25}
+PACKAGED ok owner BlockPos{x=26, y=66, z=-1}
+PACKAGED ok owner BlockPos{x=26, y=66, z=-5}
+PACKAGED ok owner BlockPos{x=26, y=66, z=-4}
+PACKAGED ok owner BlockPos{x=26, y=66, z=-8}
+PACKAGED ok owner BlockPos{x=26, y=66, z=-3}
+PACKAGED ok owner BlockPos{x=26, y=66, z=-7}
+PACKAGED ok owner BlockPos{x=26, y=66, z=-2}
+PACKAGED ok owner BlockPos{x=26, y=66, z=-6}
+PACKAGED ok owner BlockPos{x=26, y=66, z=21}
+PACKAGED ok owner BlockPos{x=26, y=66, z=18}
+PACKAGED ok owner BlockPos{x=26, y=66, z=20}
+PACKAGED ok owner BlockPos{x=26, y=66, z=19}
+PACKAGED ok owner BlockPos{x=26, y=66, z=23}
+PACKAGED ok owner BlockPos{x=26, y=66, z=16}
+PACKAGED ok owner BlockPos{x=26, y=66, z=22}
+PACKAGED ok owner BlockPos{x=26, y=66, z=17}
+PACKAGED ok 33 active owned mills on nine chunks
+PACKAGED ok arrival lamp
+PACKAGED ok initial aim hits central floor
+PACKAGED ok holding mouse places only, no accidental activation
+PACKAGED ok actual second click and first reset on the packed mod
+PACKAGED ok packed trial starts at x1 before the first wave
+PACKAGED ok packed trial places a vanilla workbench
+PACKAGED ok workshop visible, equipment sealed
+PACKAGED ok exit restores original progress, exactly one core spent
+PACKAGED ok renamed enchanted demo sword survived
+PACKAGED PASS mode 8
+
+[check-outpost]
+PACKAGED confirm disposable old map backup and load
+PACKAGED ok non-op survival
+PACKAGED ok valid slot 5
+PACKAGED ok player on outpost deck
+PACKAGED ok saved arm and threat
+PACKAGED ok equipment and max HP
+PACKAGED ok 8 working lines and matching owners, 332 items
+PACKAGED ok test subject in scratch world
+PACKAGED ok new creeper scaled to threat 6
+PACKAGED ok test subject in scratch world
+PACKAGED ok command control remains vanilla
+PACKAGED ok no free powers on old map
+PACKAGED ok bought blink only
+PACKAGED ok both creepers detonated
+PACKAGED ok glass survived buffed blast 4/4, vanilla control 0/4
+PACKAGED ok R blinks from deck
+PACKAGED ok gravity landed on arena
+PACKAGED ok real production and dust after reload
+PACKAGED ok 8 working lines and matching owners, 376 items
+PACKAGED ok stock rises after restart
+PACKAGED ok automatic pursuit after previous save import, rank 6, 2 nearby
+PACKAGED distance 9.235074
+PACKAGED distance 9.36629
+PACKAGED ok G opens packaged jar
+PACKAGED ok hunters track THIS player without acceptance
+PACKAGED ok live portal
+PACKAGED ok used outpost portal
+PACKAGED ok a built Nether portal does not skip exploration
+PACKAGED ok built portal opens the Stage 6 arm upgrade independently of survey
+PACKAGED ok safe Nether arrival
+PACKAGED PASS mode 5
+
+[check-trailhead]
+PACKAGED confirm disposable old map backup and load
+PACKAGED ok non-op survival
+PACKAGED ok valid slot 0
+PACKAGED ok fresh character
+PACKAGED ok normal seed on grass
+PACKAGED ok first real 1/64 with attack held
+PACKAGED ok release freezes first chip
+PACKAGED ok G panel
+PACKAGED PASS mode 0

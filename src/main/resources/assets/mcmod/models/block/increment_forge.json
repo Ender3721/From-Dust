@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "mcmod:block/increment_forge_top",
+    "side": "mcmod:block/increment_forge_side",
+    "bottom": "mcmod:block/increment_forge_side"
+  }
+}

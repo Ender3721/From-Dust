@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mcmod:increment_chestplate_i",
+    "mcmod:increment_chestplate_ii",
+    "mcmod:increment_chestplate_iii",
+    "mcmod:final_chestplate"
+  ]
+}

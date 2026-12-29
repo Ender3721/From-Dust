@@ -1,0 +1,62 @@
+Meridian chamber arrangements
+
+Python 313
+PASS prepare 80 s 7 layers 516 notes, MIDI, levels, loop edges, mutes
+PASS battle entries [0.0, 7.5, 15.0, 22.5, 30.0, 37.5]
+PASS battle 60 s 8 layers 1038 notes, MIDI, levels, loop edges, mutes
+PASS finale entries [0.0, 3.75, 7.5, 11.25, 22.5, 30.0]
+PASS finale 60 s 8 layers 1459 notes, MIDI, levels, loop edges, mutes
+PASS 12 editable tracks with percussion and melody channel separation
+PASS single-line themes open in their own tabs and undo restores the arrangement
+PASS editor defaults, navigation, split, undo, A/B playback, cuts, version switch, save, re-open and single-cue write to sandbox
+Python 314
+PASS prepare 80 s 7 layers 516 notes, MIDI, levels, loop edges, mutes
+PASS battle entries [0.0, 7.5, 15.0, 22.5, 30.0, 37.5]
+PASS battle 60 s 8 layers 1038 notes, MIDI, levels, loop edges, mutes
+PASS finale entries [0.0, 3.75, 7.5, 11.25, 22.5, 30.0]
+PASS finale 60 s 8 layers 1459 notes, MIDI, levels, loop edges, mutes
+PASS 12 editable tracks with percussion and melody channel separation
+PASS single-line themes open in their own tabs and undo restores the arrangement
+PASS editor defaults, navigation, split, undo, A/B playback, cuts, version switch, save, re-open and single-cue write to sandbox
+
+Client test sim
+DUST_CHECK ok isolated null audio device
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.5
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+DUST_CHECK ok one personal final boss
+DUST_CHECK ok last echo wakes clock before music change
+DUST_CHECK stream mcmod:music.meridian.battle gain 0.66
+DUST_CHECK ok one music stream mcmod:music.meridian.battle after 2 trial starts
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.5
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 3 trial starts
+DUST_CHECK ok music slider mutes the trial
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.5
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 4 trial starts
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.5
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 5 trial starts
+DUST_CHECK ok music resumes streaming on resource reload
+DUST_CHECK stream mcmod:music.meridian.finale gain 0.7
+DUST_CHECK ok one music stream mcmod:music.meridian.finale after 6 trial starts
+DUST_CHECK stream minecraft:music.game gain 0.8
+DUST_CHECK ok one physical music channel throughout all switches and reload
+DUST_CHECK ok no trial music after exit
+DUST_CHECK ok vanilla music selection restored
+DUST_CHECK PASS score
+
+Client test natural
+DUST_CHECK ok isolated null audio device
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.5
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+DUST_CHECK ok one personal final boss
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.5
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 2 trial starts
+DUST_CHECK ok one music stream across natural loop
+DUST_CHECK ok can exit during the second pass
+DUST_CHECK stream minecraft:music.game gain 0.4
+DUST_CHECK ok no trial stream after leaving loop
+DUST_CHECK PASS score

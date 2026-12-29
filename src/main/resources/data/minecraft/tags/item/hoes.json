@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mcmod:increment_hoe_i",
+    "mcmod:increment_hoe_ii",
+    "mcmod:increment_hoe_iii",
+    "mcmod:final_hoe"
+  ]
+}

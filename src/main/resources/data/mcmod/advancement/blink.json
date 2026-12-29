@@ -1,0 +1,24 @@
+{
+  "parent": "mcmod:armed",
+  "display": {
+    "icon": {
+      "id": "minecraft:ender_pearl",
+      "count": 1
+    },
+    "title": {
+      "translate": "mcmod.deed.blink"
+    },
+    "description": {
+      "translate": "mcmod.desc.blink"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "step": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

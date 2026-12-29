@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "got_iii": {"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":"mcmod:increment_iii"}]}},
+    "got_box": {"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":"minecraft:ender_chest"}]}}
+  },
+  "requirements": [["got_iii","got_box"]],
+  "rewards":{"recipes":["mcmod:increment_domain"]}
+}

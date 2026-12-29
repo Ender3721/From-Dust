@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mcmod:increment_pickaxe_i",
+    "mcmod:increment_pickaxe_ii",
+    "mcmod:increment_pickaxe_iii",
+    "mcmod:final_pickaxe"
+  ]
+}

@@ -1,0 +1,23 @@
+Required Notice: Copyright (c) 2026 Zwit
+
+寸土工坊 · From Dust
+
+作者 Zwit
+本项目的原创代码、配乐和美术按 PolyForm Noncommercial License 1.0.0 授权。
+可按许可条款查看、使用、修改和非商业分发。分发时请一并提供许可全文或
+许可网址，保留上方的 Required Notice。完整条款见 LICENSE。
+
+The original code, music and artwork of From Dust are licensed under the
+PolyForm Noncommercial License 1.0.0. See LICENSE or
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+第三方材料沿用各自的许可。
+Third-party materials retain their respective licenses.
+
+* NeoForged project template (2023) — MIT, see TEMPLATE_LICENSE.txt.
+* Gradle Wrapper — Apache License 2.0, see gradle/wrapper/LICENSE.txt
+  in the source distribution.
+* VSCO 2 Community Edition and Emilyguitar samples — CC0 1.0.
+  See tools/musicdesk/chamber/README.md in the source distribution.
+* Minecraft and NeoForge are separate dependencies. This license does
+  not grant rights in Minecraft, NeoForge or any third-party content.

@@ -1,0 +1,412 @@
+From Dust 0.9.0 | MC 1.21.1 | NeoForge 21.1.132
+Isolated development scenarios, server tests and packaged demo checks. See docs/验证记录.md for scope.
+Final JAR SHA-256 4a2f985c91b0ed552f8c75d7a878cbe3441e01044e8ab94ddccae88eb1ea74ad
+
+=== creative ===
+ok all 65 registered mod items visible
+ok one entry per item and all stacks included in vanilla search
+ok page 2 bottle icon opens ordered workshop
+ok four complete equipment rows, all mills below
+ok Chinese creative search shows exactly three bottles
+ok exact localized name and denomination 1K
+ok exact localized name and denomination 1M
+ok exact localized name and denomination 1B
+ok picked up bottle 0
+ok use bottle 0
+ok creative sync 1K
+ok picked up bottle 1
+ok use bottle 1
+ok creative sync 1M
+ok picked up bottle 2
+ok use bottle 2
+ok creative sync 1B
+ok face values bypass 37% bonus, machine history and production count
+ok reusable creative bottle 0
+ok reusable creative bottle 1
+ok reusable creative bottle 2
+ok stage zero creative instant breaks ore without getting dust
+ok picked up bottle 0
+ok use bottle 0
+ok survival uses one item in either hand including last bottle
+ok bottles leave output and equipped bonus untouched
+ok no bottle subsidy inside either trial phase
+ok bottle count and exact credit survive save and reload
+PASS creative
+
+=== loot ===
+ok minecraft:chests/abandoned_mineshaft extra bottles in 263 / 2000 chests
+ok minecraft:chests/desert_pyramid extra bottles in 252 / 2000 chests
+ok minecraft:chests/woodland_mansion extra bottles in 268 / 2000 chests
+ok minecraft:chests/village/village_desert_house extra bottles in 273 / 2000 chests
+ok minecraft:chests/ruined_portal extra bottles in 278 / 2000 chests
+ok minecraft:chests/shipwreck_treasure extra bottles in 251 / 2000 chests
+ok minecraft:chests/stronghold_library extra bottles in 223 / 2000 chests
+ok minecraft:chests/nether_bridge extra bottles in 241 / 2000 chests
+ok minecraft:chests/bastion_treasure extra bottles in 253 / 2000 chests
+ok minecraft:chests/end_city_treasure extra bottles in 274 / 2000 chests
+ok 20000 vanilla loot rolls small=2482 medium=94 large=0 no doubles
+ok starter chest, vaults, mob drops, block drops and other loot excluded
+ok ordinary storage unaffected
+ok actual chest retains normal loot and one rare bottle
+ok reopening does not reroll
+ok opened test chest
+PASS loot
+
+=== benefits ===
+ok purchased only 1
+ok purchased only 2
+ok purchased only 8
+ok purchased only 3
+ok purchased only 7
+ok purchased only 0
+ok paid powers started in survival
+ok upgraded and injured Stats[hit=8.0, armor=30.0, speed=0.14700000219047069, max=26.0, hp=24.0, step=1.1]
+ok paid abilities before switching
+ok creative client receives paid effects and can draw HUD
+ok Alt opens radial selector
+ok Alt opens radial selector
+ok creative flight selector does not spend dust or suppress vanilla flying
+ok creative bonuses without survival mining
+ok attack, armor, max HP, wounded HP, speed and step retained Stats[hit=8.0, armor=30.0, speed=0.14700000219047069, max=26.0, hp=24.0, step=1.1]
+ok ongoing abilities kept at ordinary price
+ok survival flight timer and fees paused during creative flight
+ok drive and overdrive preserved across actual eight-item production cycle
+ok mill credits 640 x 8 x 1.20 x 1.25 once, earns 960/s gross and 456/s net
+ok single upkeep charge per second in creative, ticks=78 spent=2016
+ok tempering retained
+ok creative player can buy an upgrade
+ok Alt opens radial selector
+ok Alt opens radial selector
+ok creative wheel turns off night vision
+ok Alt opens radial selector
+ok creative wheel reactivates night vision
+ok workshop stays accessible
+ok survival flight resumes with remaining time
+ok no losses or duplicate stats after round trip
+ok survival flight ends normally
+ok five more switches without flight leak or stacked modifiers
+PASS benefits
+
+=== ledger ===
+ok 10,000 changing yields and 400 NBT reloads match exact reference
+ok spending down to 1 restores small display without truncating lifetime
+ok only worn armor and the active weapon count
+ok fractional credits retained across saves
+ok one hundred base dust earns 115
+ok actual iron mill credits 640 x 1.30 x 1.15 plus fractional carry 1071 output 1
+ok 10s history and forecast include the equipped rate bonus
+ok no 9Q wallet limit
+ok arbitrary-precision payout at 10^80+5 percent
+ok uncapped high-rank 100-level price and exact spending
+ok large values never wrap
+ok oversized order rejected
+ok exact large wallet synced to client
+ok only display +infinity beyond the per-second limit, deduct expenses first
+ok exact 80+ digit dust balance after game restart
+PASS ledger
+
+=== wings ===
+ok purchased only 3
+ok purchased only 4
+ok purchased only 6
+ok surface failure costs no cooldown
+ok Alt opens radial selector
+ok teleported through roof to open surface
+ok Alt opens radial selector
+ok returned to personal respawn point
+ok Z grants active flight
+ok Alt opens radial selector
+ok radial landing revokes grant
+ok cannot bypass cooldown
+ok can fly again after cooldown
+ok expires in air with slow falling
+ok test disconnect during flight
+ok flight cannot leak through logout
+PASS wings
+
+=== slices ===
+ok real renderer stage -1 after reload=false
+ok client 0 depth=0 y=1.0 reload=false
+ok real renderer stage 7 after reload=false
+ok client 1 depth=48 y=1.0 reload=false
+ok real renderer stage 5 after reload=false
+ok client 2 depth=32 y=1.0 reload=false
+ok real renderer stage 3 after reload=false
+ok client 3 depth=24 y=1.0 reload=false
+ok real renderer stage 6 after reload=false
+ok client 4 depth=40 y=1.0 reload=false
+ok real renderer stage 5 after reload=false
+ok client 5 depth=32 y=0.875 reload=false
+ok real renderer stage 2 after reload=false
+ok client 6 depth=16 y=0.5 reload=false
+ok chest survived
+ok server collision
+ok changed type clears
+ok new block is whole
+ok real renderer stage -1 after reload=true
+ok client 0 depth=0 y=1.0 reload=true
+ok real renderer stage 7 after reload=true
+ok client 1 depth=48 y=1.0 reload=true
+ok real renderer stage 5 after reload=true
+ok client 2 depth=32 y=1.0 reload=true
+ok real renderer stage 3 after reload=true
+ok client 3 depth=24 y=1.0 reload=true
+ok real renderer stage 6 after reload=true
+ok client 4 depth=40 y=1.0 reload=true
+ok real renderer stage 5 after reload=true
+ok client 5 depth=32 y=0.875 reload=true
+ok real renderer stage 2 after reload=true
+ok client 6 depth=16 y=0.5 reload=true
+ok chest survived
+ok server collision
+ok real renderer stage -1 after reload=true
+ok client 0 depth=0 y=1.0 reload=true
+ok real renderer stage 7 after reload=true
+ok client 1 depth=48 y=1.0 reload=true
+ok real renderer stage 5 after reload=true
+ok client 2 depth=32 y=1.0 reload=true
+ok real renderer stage 3 after reload=true
+ok client 3 depth=24 y=1.0 reload=true
+ok real renderer stage 6 after reload=true
+ok client 4 depth=40 y=1.0 reload=true
+ok real renderer stage 5 after reload=true
+ok client 5 depth=32 y=0.875 reload=true
+ok real renderer stage 2 after reload=true
+ok client 6 depth=16 y=0.5 reload=true
+ok chest survived
+ok server collision
+ok destroyed block no longer has cracks
+PASS slices
+
+=== drain ===
+ok short purchase leaves wallet intact
+ok purchased only 1
+ok purchased only 2
+ok purchased only 3
+ok purchased only 8
+ok purchased only 4
+ok purchased only 6
+ok purchased only 0
+ok duplicate unlock rejected
+ok two separate prices
+ok 7 prepaid ticks remain after save
+ok only unaffordable power stops
+ok final 23 dust untouched
+ok no silent restart
+ok old automatic powers off and paid tempering retained
+ok fire takes priority at identical billing time
+ok turn off even with zero dust
+ok cannot begin expensive cast or cooldown without dust
+ok overdrive started
+ok 15 overdrive charges, no extra at timeout
+ok no spend during cooldown
+ok no charge on failed surface
+ok maximum stage cannot give a free effect
+ok sustained overdrive started
+ok sustained overdrive ran past 15s
+ok sustained overdrive stopped at empty wallet
+ok one second of flight
+ok out of fuel, safe glide and cooldown
+PASS drain
+
+=== trial ===
+ok paid powers before the ritual
+ok in the shared domain
+ok throwing ingots is not required
+ok old offering ritual disabled
+ok centre accepts ordinary block
+ok blocked centre reroutes
+ok ordinary right click places without auto-start
+ok visitor cannot start or break core
+ok owner may recover unactivated token
+ok left click recovers one core
+ok ordinary right click places without auto-start
+ok peaceful leaves the placed core intact
+ok right-click opens trial and consumes exactly one core
+ok one personal final boss
+ok five-minute reset and no carried skills 5952
+ok wallet and all equipment sealed
+ok frozen balance and no inventory data leaks
+ok sleep immunity
+ok machine access sealed
+ok works without any factory
+ok autosave stores original progress for crash recovery
+ok saved bag and refined sword are lossless
+ok no permanent items bought from temporary wallet
+ok cannot pick up outside items
+ok abort is idempotent
+ok permanent progression restored
+ok permanent balance restored
+ok exact bag, armor, offhand, weapon and effects restored
+ok exactly 12 final ingots on victory only
+ok correct reward count on interruption
+ok ordinary right click places without auto-start
+ok right-click opens trial and consumes exactly one core
+ok one personal final boss
+ok five-minute reset and no carried skills 5949
+ok wallet and all equipment sealed
+ok frozen balance and no inventory data leaks
+ok sleep immunity
+ok machine access sealed
+ok works without any factory
+ok autosave stores original progress for crash recovery
+ok saved bag and refined sword are lossless
+ok fatal attack safely exits
+ok permanent progression restored
+ok permanent balance restored
+ok exact bag, armor, offhand, weapon and effects restored
+ok exactly 12 final ingots on victory only
+ok correct reward count on interruption
+ok ordinary right click places without auto-start
+ok right-click opens trial and consumes exactly one core
+ok one personal final boss
+ok five-minute reset and no carried skills 5953
+ok wallet and all equipment sealed
+ok frozen balance and no inventory data leaks
+ok sleep immunity
+ok machine access sealed
+ok works without any factory
+ok autosave stores original progress for crash recovery
+ok saved bag and refined sword are lossless
+ok permanent progression restored
+ok permanent balance restored
+ok exact bag, armor, offhand, weapon and effects restored
+ok exactly 12 final ingots on victory only
+ok correct reward count on interruption
+ok disconnect leaves no live boss
+ok no ingot reimbursements after valid summon
+PASS trial
+
+=== dedicated server (NeoForge GameTestServer) ===
+PASS personal trial wallets, phase reset and separate reward collection
+PASS personal monster scaling
+PASS independent inventory transactions
+PASS creative and survival wallets, cooldown, overflow, both trial phases and spectators
+PASS ruined portal exact target and fallbacks
+PASS individual unlocks and upkeep
+PASS 36864 unique plot chunks
+PASS machine ownership, final pack collection and radius
+PASS four server-authoritative telegraphs
+PASS independent compass history and core binding
+
+=== packaged trailhead ===
+ok non-op survival
+ok valid slot 0
+ok fresh character
+ok normal seed on grass
+ok first real 1/64 with attack held
+ok release freezes first chip
+ok G panel
+PASS mode 0
+
+=== packaged outpost ===
+ok non-op survival
+ok valid slot 5
+ok player on outpost deck
+ok saved arm and threat
+ok equipment and max HP
+ok 8 working lines and matching owners, 332 items
+ok test subject in scratch world
+ok new creeper scaled to threat 6
+ok test subject in scratch world
+ok command control remains vanilla
+ok no free powers on old map
+ok bought blink only
+ok both creepers detonated
+ok glass survived buffed blast 4/4, vanilla control 0/4
+ok R blinks from deck
+ok gravity landed on arena
+ok real production and dust after reload
+ok 8 working lines and matching owners, 360 items
+ok stock rises after restart
+ok automatic pursuit after previous save import, rank 6, 2 nearby
+distance 9.383825
+distance 9.514246
+ok G opens packaged jar
+ok hunters track THIS player without acceptance
+ok live portal
+ok used outpost portal
+ok a built Nether portal does not skip exploration
+ok built portal opens the Stage 6 arm upgrade independently of survey
+ok safe Nether arrival
+PASS mode 5
+
+=== packaged armory ===
+ok non-op survival
+ok valid slot 6
+ok equipped full II armor + 8 production lines
+ok 3 backpack tiers
+ok 8 working lines and matching owners, 303 items
+ok 27 pieces of gear
+ok server chunk still cut after import
+ok armory kit, key, food, bag page 8
+ok client sync stored cuts
+ok M switches 3 by 3
+ok G works in armory
+ok K opens abilities
+ok unlocked night vision starts off
+ok Alt opens radial wheel
+ok one tier III batch credits exactly 32 XP in player HUD
+ok actual G recipe used two diamonds from last page
+ok 8 working lines and matching owners, 331 items
+ok stock rises while wearing tier II
+ok key equipped on client
+ok first use moves mills only
+ok all 8 transferred and no original chest removed
+ok dimension registered for old world
+ok second use enters freshly added dimension
+ok 8 client-visible mills on new island
+ok domain return from old save
+PASS mode 6
+
+=== packaged meridian ===
+ok non-op survival
+ok valid slot 8
+ok saved demo is inside its own factory
+ok ready core and materials for a second attempt
+ok owner BlockPos{x=-11, y=66, z=-1}
+ok owner BlockPos{x=-11, y=66, z=-6}
+ok owner BlockPos{x=-11, y=66, z=-2}
+ok owner BlockPos{x=-11, y=66, z=-7}
+ok owner BlockPos{x=-11, y=66, z=-8}
+ok owner BlockPos{x=-11, y=66, z=-3}
+ok owner BlockPos{x=-11, y=66, z=-4}
+ok owner BlockPos{x=-11, y=66, z=-5}
+ok owner BlockPos{x=-11, y=66, z=17}
+ok owner BlockPos{x=-11, y=66, z=22}
+ok owner BlockPos{x=-11, y=66, z=20}
+ok owner BlockPos{x=-11, y=66, z=21}
+ok owner BlockPos{x=-11, y=66, z=16}
+ok owner BlockPos{x=-11, y=66, z=19}
+ok owner BlockPos{x=-11, y=66, z=18}
+ok owner BlockPos{x=-11, y=66, z=23}
+ok owner BlockPos{x=8, y=66, z=25}
+ok owner BlockPos{x=26, y=66, z=-1}
+ok owner BlockPos{x=26, y=66, z=-5}
+ok owner BlockPos{x=26, y=66, z=-4}
+ok owner BlockPos{x=26, y=66, z=-8}
+ok owner BlockPos{x=26, y=66, z=-3}
+ok owner BlockPos{x=26, y=66, z=-7}
+ok owner BlockPos{x=26, y=66, z=-2}
+ok owner BlockPos{x=26, y=66, z=-6}
+ok owner BlockPos{x=26, y=66, z=21}
+ok owner BlockPos{x=26, y=66, z=18}
+ok owner BlockPos{x=26, y=66, z=20}
+ok owner BlockPos{x=26, y=66, z=19}
+ok owner BlockPos{x=26, y=66, z=23}
+ok owner BlockPos{x=26, y=66, z=16}
+ok owner BlockPos{x=26, y=66, z=22}
+ok owner BlockPos{x=26, y=66, z=17}
+ok 33 active owned mills on nine chunks
+ok arrival lamp
+ok initial aim hits central floor
+ok holding mouse places only, no accidental activation
+ok actual second click and first reset on the packed mod
+ok workshop visible, equipment sealed
+ok exit restores original progress, exactly one core spent
+ok renamed enchanted demo sword survived
+PASS mode 8
+
+PASS 8 in-game scenarios (251 checks)
+PASS 10 dedicated server tests
+PASS 4 packaged demo maps (104 checks)

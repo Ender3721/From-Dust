@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["II", " S", " S"],
+  "key": {"I": {"item":"mcmod:increment_iii"}, "S": {"item":"minecraft:stick"}},
+  "result": {"id":"mcmod:increment_hoe_iii","count":1}
+}

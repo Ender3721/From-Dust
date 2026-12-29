@@ -1,0 +1,1050 @@
+From Dust 0.6.0 | MC 1.21.1 | NeoForge 21.1.132
+Isolated development scenarios, server tests and packaged demo checks. See docs/验证记录.md for scope.
+Final JAR SHA-256 096ac719d7524087e16b70304e885c547d80ca999b3e2c348ee9b9da46e4757e
+
+=== strike ===
+ok bought 80 tempering levels at stage 6
+ok early End entry keeps exploration locked
+ok live vanilla dragon generation 1
+ok full health
+ok fully charged attack
+ok level 80 leaves 0.2 health without a critical
+ok nonlethal opening gives nothing
+ok bought level 81 from the exact budget
+ok live vanilla dragon generation 1
+ok full health
+ok fully charged attack
+ok level 81 with unenchanted diamond sword
+ok single player sword attack was lethal
+ok normal dragon credit
+ok prior damage disqualifies even after full healing
+ok no duplicate first dragon ingots
+ok defeating a dragon does not fill earlier route visits
+dragon #1 health=0.0 cores=1
+ok crystal placed north
+ok crystal placed east
+ok crystal placed south
+ok crystal placed west
+Ritual 1 started at 340
+ok live vanilla dragon generation 2
+ok full health
+ok fully charged attack
+ok level 81 with unenchanted diamond sword
+ok single player sword attack was lethal
+ok normal dragon credit
+ok actual advancement ONE_STRIKE
+ok respawn first one-shot earns extra core
+ok no duplicate first dragon ingots
+ok defeating a dragon does not fill earlier route visits
+dragon #2 health=0.0 cores=3
+ok personal title animation on strike 2
+ok one-strike credit survives reattachment without a second bonus
+ok crystal placed north
+ok crystal placed east
+ok crystal placed south
+ok crystal placed west
+Ritual 2 started at 1170
+ok live vanilla dragon generation 3
+ok full health
+ok fully charged attack
+ok level 81 with unenchanted diamond sword
+ok single player sword attack was lethal
+ok normal dragon credit
+ok actual advancement ONE_STRIKE
+ok repeat one-shot only normal core
+ok no duplicate first dragon ingots
+ok defeating a dragon does not fill earlier route visits
+dragon #3 health=1.0 cores=4
+ok personal title animation on strike 3
+ok normal HUD returns after the airborne death animation
+PASS strike
+
+=== survey ===
+ok vanilla seed has real objectives
+ok gate 6 requires Nether
+ok no bypass and no debit
+ok actual early stronghold and eye achievement
+ok early stronghold and eyes do not unlock any future destinations, even after reattachment
+ok Nether without any exploration still opens arm 6
+ok Nether auto and manual search both locked
+ok purchased arm 6 independently
+ok selected 11
+ok real structure Y for 11
+ok temple alone grants point one
+ok selected 10
+ok real structure Y for 10
+ok parallel sites do not skip portal
+ok legacy vanilla milestones never synthesize visits
+ok mansion alone grants point one, keeps purchased arm
+PASS survey
+
+=== portal ===
+ok structure locator provided a coarse position
+ok specified coarse marker reproduced
+ok choose a real mine first
+ok portal navigation unlocked by real mine visit
+ok legacy target has unknown elevation
+ok frame + nearby loot chest synced
+actual target BlockPos{x=-412, y=28, z=69} chest BlockPos{x=-408, y=28, z=73} height difference 45 three-dimensional distance 45
+ok actual buried chest exactly matches expected coordinates
+ok underground target no longer shows arrival on surface
+ok both real target blocks verified
+ok exact frame, chest and coarse start survive save
+ok N opens portal picker
+ok explicit nearby search also resolves directly
+ok reopened the same world with exact coordinates still present
+ok chest fallback on dismantled ruin
+ok entering the generated ruin grants a point even without obsidian, chest or eye
+ok no false frame or chest on exhausted ruin
+ok clear removes both markers
+PASS portal
+
+=== domain ===
+ok dimension loaded
+ok real 3x3 domain recipe
+ok only two owned nearby machines
+ok no foreign stock, mode or breaking in overworld
+ok distinct chunk-aligned plots
+ok precisely 3x3 chunks
+ok plot and landing protected
+ok foreign plot rejected
+ok not enough space aborts before mutation
+ok failed second removal rolls back
+ok restored original data
+ok right click a mill moved both machines
+ok foreign and distant machines untouched
+ok chest untouched
+ok no stock spilled
+ok occupied bay untouched
+ok preserved owner and location
+ok preserved owner and location
+ok exactly two live machines in domain
+ok stock, accrued work, fraction and mode preserved
+ok visitor cannot use or break a mill
+ok machine exports to chest while owner is in overworld
+ok nine ticking tickets with no player in the domain, owner in Overworld
+ok all nine domain chunks are actually loaded from Overworld
+ok production credited across dimensions in Overworld (chest 0 -> 1)
+ok an offline owner's mill stays idle even inside a loaded chunk
+ok shift-use enters shared domain
+ok client has moved machine in dimension
+ok logout removed all nine tickets before saving player
+ok logging in renewed just the owner tickets
+ok saved inside correct dimension
+ok persistent unique plots
+ok no reinitialization or lost inventory on relog
+ok void recovery
+ok return to original overworld site
+ok key not consumed
+ok owner in Nether
+ok nine ticking tickets with no player in the domain, owner in Nether
+ok all nine domain chunks are actually loaded from Nether
+ok production credited across dimensions in Nether (chest 3 -> 4)
+ok an offline owner's mill stays idle even inside a loaded chunk
+ok owner in End
+ok nine ticking tickets with no player in the domain, owner in End
+ok all nine domain chunks are actually loaded from End
+ok production credited across dimensions in End (chest 4 -> 5)
+ok an offline owner's mill stays idle even inside a loaded chunk
+PASS domain
+
+=== supplies ===
+ok compass discovers the eye in an advanced pack without consuming it
+ok client sees 3 loose plus 9 packed logs
+ok real G upgrade debits exactly once
+ok loose materials used
+ok normal, infinite and advanced page 8 offhand all paid
+ok named and custom-data ingredients protected
+ok loose materials used
+ok normal, infinite and advanced page 8 offhand all paid
+ok named and custom-data ingredients protected
+ok purchased only 5
+ok K food conversion uses bag-only food
+ok preview counts exact packed stock beyond long without overflow
+ok tier I four batches award 32 vanilla XP
+ok four batches use loose stone first, exact subtraction beyond 64-bit, charcoal substitute
+ok not enough coal, no free XP
+ok missing coal does not debit stone or wallet
+ok full inventory with bag-only ingredients correctly blocked
+ok no loss if no room for machine
+ok bag food safe when no room
+ok spending six loose items frees machine slot
+ok machine uses six loose and ten packed cobblestones
+ok client agrees after large transaction
+ok vanilla XP bar updated on client
+ok no space for ingots, no free XP or debit
+ok four tier II batches award 64 points
+ok four tier III batches award 128 points
+ok compass has no ingot XP
+ok eyes have no ingot XP
+ok vanilla XP sync after mixed orders
+PASS supplies
+
+=== snow ===
+ok snow layer has no artificial digging cost
+ok stacked snow follows layer rules
+ok solid snow remains a soil block
+ok snow still rests on the intact surface
+ok adjacent snow preserved
+ok no fresh floating snow
+ok snowy grass remains snowy
+ok snow on intact neighbor
+ok client sees clean snow rim
+ok support lost clears snow
+ok bare hands finish a solid snow block
+ok final 1/64 of snow grants exactly one dust, actual 1
+PASS snow
+
+=== light ===
+ok 39/64 cracks
+ok world lighting is untouched
+ok dark room stays dark
+ok daylight and glowstone preserved
+ok cracks clear with the block
+PASS light
+
+=== lord ===
+ok personal fight scaling
+ok real seal recipe
+ok no summon before dragon
+ok first core
+ok not consumed outside plot
+ok actual wither kill
+ok one core from wither at killer
+ok wither loot
+ok in domain
+ok cannot summon on another player's land
+ok wither drop collected
+ok one seal spent
+ok cannot double summon
+ok boss bound at a distance
+ok other player cannot steal kill
+ok fight underway 0
+ok fight underway 0
+ok fight underway 0
+ok fight underway 0
+ok fight underway 0
+ok fight underway 0
+ok fight underway 0
+ok fight underway 0
+ok fight underway 1
+ok fight underway 1
+ok fight underway 1
+ok fight underway 1
+ok fight underway 1
+ok fight underway 1
+ok fight underway 0
+ok only owner hurt in red circle
+ok phase two
+ok fight underway 0
+ok fight underway 2
+ok fight underway 2
+ok red and cyan attacks resolved
+ok machine and stock intact
+ok phase three
+ok defeated domain lord
+ok one core at summoner's feet
+ok exactly one personal boss reward
+ok second challenge allowed after defeat
+ok owner left plot
+ok abandoned fight cleaned without extra drop
+PASS lord
+
+=== tuning ===
+ok purchased only 3
+ok purchased only 7
+ok purchased only 6
+ok purchased only 4
+ok purchased only 8
+ok dragon gate checks even traded cores
+ok malformed or stale upgrades
+ok cannot bind passive, unknown or unlearned powers
+ok 12 to 20 seconds via K
+ok next duration costs five times more
+ok recovery has separate cost ladder
+ok confirmation cannot be double clicked
+ok permanent flight zero from page 8 with levels remaining
+ok binding affects only selected power and no dust
+ok cannot double bind or pay past zero
+ok duration tier 3
+ok duration tier 4
+ok duration tier 5
+ok duration tier 6
+ok 60s max
+ok actual zero cooldown flight
+ok immediate takeoff still costs dust
+ok bind blink at rank zero, reset a running cooldown
+ok no core cannot bind
+ok home tier 1
+ok home tier 2
+ok home tier 3
+ok home tier 4
+ok home tier 5
+ok home tier 6
+ok home recovery minimum
+ok overdrive tracks
+ok 20s on and 51s recovery
+ok permanent tracks survive reload
+PASS tuning
+
+=== learn ===
+ok not granted 0
+ok not granted 1
+ok not granted 2
+ok not granted 3
+ok not granted 4
+ok not granted 5
+ok not granted 6
+ok not granted 7
+ok not granted 8
+ok invalid and stale purchases
+ok R, V, Z cannot bypass unlock at maximum stage
+ok Alt opens radial selector
+ok Alt opens radial selector
+ok locked wheel only opens quote
+ok accurate 12/s forecast before the first payout, paused mill excluded
+ok double click buys once and does not switch on
+ok purchases are independent
+ok first second paid once
+ok replayed toggle is ignored
+ok paid for exactly two seconds
+ok Alt opens radial selector
+ok stop is free
+ok Star Core purchase starts off
+ok V starts paid overdrive
+ok V stops sustained overdrive
+ok exact purchases and balance survive reload
+PASS learn
+
+=== drain ===
+ok short purchase leaves wallet intact
+ok purchased only 1
+ok purchased only 2
+ok purchased only 3
+ok purchased only 8
+ok purchased only 4
+ok purchased only 6
+ok purchased only 0
+ok duplicate unlock rejected
+ok two separate prices
+ok 7 prepaid ticks remain after save
+ok only unaffordable power stops
+ok final 23 dust untouched
+ok no silent restart
+ok old automatic powers off and paid tempering retained
+ok fire takes priority at identical billing time
+ok turn off even with zero dust
+ok cannot begin expensive cast or cooldown without dust
+ok overdrive started
+ok 15 overdrive charges, no extra at timeout
+ok no spend during cooldown
+ok no charge on failed surface
+ok maximum stage cannot give a free effect
+ok sustained overdrive started
+ok sustained overdrive ran past 15s
+ok sustained overdrive stopped at empty wallet
+ok one second of flight
+ok out of fuel, safe glide and cooldown
+PASS drain
+
+=== powers ===
+ok early temper locked
+ok early flight locked
+ok legacy defaults
+ok arbitrary precision step after a huge saved level
+ok K opens abilities
+ok paid 16k with the real first button
+ok stale or malicious quotes rejected
+ok 10 step quote
+ok buy max 32
+ok threat linked before dragon
+ok reloaded levels and exact wallet
+PASS powers
+
+=== wings ===
+ok purchased only 3
+ok purchased only 4
+ok purchased only 6
+ok surface failure costs no cooldown
+ok Alt opens radial selector
+ok teleported through roof to open surface
+ok Alt opens radial selector
+ok returned to personal respawn point
+ok Z grants active flight
+ok Alt opens radial selector
+ok radial landing revokes grant
+ok cannot bypass cooldown
+ok can fly again after cooldown
+ok expires in air with slow falling
+ok test disconnect during flight
+ok flight cannot leak through logout
+PASS wings
+
+=== foods ===
+ok food cannot bypass purchase
+ok purchased only 5
+ok named and offhand food excluded
+ok bad orders rejected
+ok converted regular food to cooked beef
+ok four breads and dust make a golden apple
+ok enchanted apple paid once
+ok no extra ingredient consumed
+ok right arrow changed to carrots
+ok no loss when inventory full
+ok consuming the last stack can free the result slot
+ok bulk conversion
+PASS foods
+
+=== night ===
+ok purchased only 1
+ok purchased only 2
+ok purchased only 5
+ok Alt opens radial selector
+ok center cancels
+ok Alt opens radial selector
+ok Alt opens radial selector
+ok wheel toggles night
+ok Alt opens radial selector
+ok wheel toggles fireproof
+ok actual lava resistance
+ok renewed after removal
+ok Alt opens radial selector
+ok food shortcut opens food page
+ok toggles survive world restart
+ok Alt opens radial selector
+ok owned effect removed
+ok does not delete another potion
+PASS night
+
+=== personal ===
+ok pre-dragon bulk tempering
+ok 900 tempered levels give only 28 extra threat
+ok fresh survival player, no shared wallet
+ok expert-only range
+ok newcomer-only range
+ok no player in range
+ok overlap favors the lower rank
+ok natural enemy tagged with the specific local player
+ok overlap with rank zero creates ordinary enemies
+ok existing high-threat mob cannot target a new arrival
+ok expert is still a valid target
+ok melee protection
+ok ranged protection
+ok expert resilience divides incoming mob damage by 46
+ok expert attacks deal 73x to enemies
+ok no PvP amplification
+ok environmental damage unchanged
+ok lower nonzero rank wins in overlap
+ok existing mob never rerolled
+ok second player has independent progression
+ok rally never switches even to stronger non-owner
+ok first player unchanged
+ok pre-dragon power applies to dragon
+ok effective health continues above vanilla cap
+PASS personal
+
+=== bench ===
+ok crafting table opened
+ok increment_pack unlocked in client book
+ok ordinary recipe appears
+ok shift craft two bags spends two chests and 16 I
+ok loaded bag before crafting
+ok loaded bag before crafting
+ok infinite_pack unlocked in client book
+ok contents, last slot and durability intact for mcmod:infinite_pack
+ok II payment exact
+ok contents, last slot and durability intact for mcmod:infinite_pack
+ok contents, last slot and durability intact for mcmod:advanced_pack
+ok name survived manual craft
+ok contents, last slot and durability intact for mcmod:advanced_pack
+ok contents, last slot and durability intact for mcmod:infinite_pack
+ok two ordinary inputs consumed and exactly one of each upgrade
+PASS bench
+
+=== packs ===
+ok correct chest recipe
+ok 54 normal slots
+ok ordinary cap with no loss
+ok right click takes half
+ok returns exact count
+ok both upgrades accept ordinary pack
+ok III recipe uses normal, not infinite
+ok contents and name survive both upgrades
+ok 54 unlimited slots
+ok unbounded same-item merge at full capacity
+ok no extraction to full inventory
+ok 7 item remainder
+ok 8 pages and page 9 refused
+ok 432 different names in 432 slots
+ok 432nd slot address
+ok 433rd item retained
+ok page 8 matches page 1
+ok last item withdraw
+ok nesting blocked
+ok active pack locked
+ok menu expires on replacement
+ok bag on client
+ok open full pack
+ok real cursor takes one stack
+ok matching button skips hotbar and unmatched
+ok client beyond long 8/8
+ok giant stack withdraw exact
+ok server matches page and count
+ok wheel switches
+ok offhand works
+ok offhand transfer
+ok reload retains both pages and huge quantity
+ok close returns carried stack
+PASS packs
+
+=== gear ===
+ok craft, unlock and repair 27/27
+ok wrong tier repair blocked
+ok tool PICKAXE 1
+ok tool AXE 1
+ok tool SHOVEL 1
+ok tool HOE 1
+ok mismatched tool does not boost
+ok immature wheat does not pay
+ok sword 1 dust 384
+ok tool PICKAXE 2
+ok tool AXE 2
+ok tool SHOVEL 2
+ok tool HOE 2
+ok mismatched tool does not boost
+ok immature wheat does not pay
+ok sword 2 dust 512
+ok tool PICKAXE 3
+ok tool AXE 3
+ok tool SHOVEL 3
+ok tool HOE 3
+ok mismatched tool does not boost
+ok immature wheat does not pay
+ok sword 3 dust 768
+ok mixed armor individual bonuses
+ok machine remainder preserved 11
+ok full set 1
+ok full set 2
+ok full set 3
+ok set only affects machine dust
+ok max gear effective gathering
+ok set and melee bonus stack
+ok full set synced
+ok wearing boots boosts movement
+ok set and boots removed
+PASS gear
+
+=== earth ===
+ok fresh survival
+ok cannot skip 64 stages by instant break
+ok grass stays unbroken
+ok early wood locked
+ok plant breakable Block{minecraft:short_grass}
+ok plant breakable Block{minecraft:dandelion}
+ok plant breakable Block{minecraft:poppy}
+ok plant breakable Block{minecraft:tall_grass}
+ok plant breakable Block{minecraft:fern}
+ok plant breakable Block{minecraft:wheat}
+ok plants never grant mining dust
+ok earned exactly 4 dust
+ok saved cut and no mining when released
+ok full collision at 4/64
+ok original grass data retained
+ok real world reload retains dust and crack
+ok client has original state after reload
+ok resumed for the remaining 60 * 15 ticks: 902
+ok exact credit and advancement
+ok one real dirt item
+ok real click spends 64
+ok scraper takes 2/64 every 13 ticks
+PASS earth
+
+=== materials ===
+ok M locked at start
+ok stage 2 soil faster than wood
+ok wood cannot skip
+ok 2 wood slices yield 12 cut=8
+ok stage 3 earth > stone
+ok log completed exactly 96
+ok half stone
+ok cannot force stone at half
+ok whole grass; half rock
+ok dirt vanilla speed
+ok tool crosses threshold, credits remaining 32
+ok diamond exact 180
+ok native final break of old cut only grants 17
+ok M toggles wide on client
+ok main break
+ok area horizontal=false sneak=false blocks=9
+ok area dust accurate 576
+ok tool damage 9
+ok main break
+ok area horizontal=false sneak=true blocks=1
+ok area dust accurate 64
+ok tool damage 1
+ok main break
+ok area horizontal=true sneak=false blocks=9
+ok area dust accurate 576
+ok tool damage 9
+ok main break
+ok area horizontal=false sneak=false blocks=7
+ok area dust accurate 448
+ok tool damage 7
+ok skips chest and unrelated ore
+ok saves wide mode
+ok M returns to single
+ok main break
+ok area horizontal=false sneak=false blocks=1
+ok area dust accurate 64
+ok tool damage 1
+PASS materials
+
+=== slices ===
+ok real renderer stage -1 after reload=false
+ok client 0 depth=0 y=1.0 reload=false
+ok real renderer stage 7 after reload=false
+ok client 1 depth=48 y=1.0 reload=false
+ok real renderer stage 5 after reload=false
+ok client 2 depth=32 y=1.0 reload=false
+ok real renderer stage 3 after reload=false
+ok client 3 depth=24 y=1.0 reload=false
+ok real renderer stage 6 after reload=false
+ok client 4 depth=40 y=1.0 reload=false
+ok real renderer stage 5 after reload=false
+ok client 5 depth=32 y=0.875 reload=false
+ok real renderer stage 2 after reload=false
+ok client 6 depth=16 y=0.5 reload=false
+ok chest survived
+ok server collision
+ok changed type clears
+ok new block is whole
+ok real renderer stage -1 after reload=true
+ok client 0 depth=0 y=1.0 reload=true
+ok real renderer stage 7 after reload=true
+ok client 1 depth=48 y=1.0 reload=true
+ok real renderer stage 5 after reload=true
+ok client 2 depth=32 y=1.0 reload=true
+ok real renderer stage 3 after reload=true
+ok client 3 depth=24 y=1.0 reload=true
+ok real renderer stage 6 after reload=true
+ok client 4 depth=40 y=1.0 reload=true
+ok real renderer stage 5 after reload=true
+ok client 5 depth=32 y=0.875 reload=true
+ok real renderer stage 2 after reload=true
+ok client 6 depth=16 y=0.5 reload=true
+ok chest survived
+ok server collision
+ok real renderer stage -1 after reload=true
+ok client 0 depth=0 y=1.0 reload=true
+ok real renderer stage 7 after reload=true
+ok client 1 depth=48 y=1.0 reload=true
+ok real renderer stage 5 after reload=true
+ok client 2 depth=32 y=1.0 reload=true
+ok real renderer stage 3 after reload=true
+ok client 3 depth=24 y=1.0 reload=true
+ok real renderer stage 6 after reload=true
+ok client 4 depth=40 y=1.0 reload=true
+ok real renderer stage 5 after reload=true
+ok client 5 depth=32 y=0.875 reload=true
+ok real renderer stage 2 after reload=true
+ok client 6 depth=16 y=0.5 reload=true
+ok chest survived
+ok server collision
+ok destroyed block no longer has cracks
+PASS slices
+
+=== modes ===
+ok purchased only 8
+ok overdrive active
+ok Shift + block places, no mode conflict
+ok Shift + tool + shield while boosted
+ok Shift + empty hands while boosted
+ok B has target net.minecraft.world.phys.BlockHitResult
+ok client holding block
+ok B switches exactly once without placement during boost
+ok switch while sprinting
+ok client sees boosted switch
+ok B blocked by wall
+PASS modes
+
+=== blink ===
+ok purchased only 7
+ok ceiling at head (-3.5, -47.814999952316285, 0.5)
+ok steep aim lands outside the side face
+ok cracked floor keeps its height (-3.5, -50.998, 3.5002939693290873)
+ok free air to range (-3.499999999999999, -48.92989197833231, -7.227525656937483)
+ok wall face over open pit (-3.5, -51.0, 5.684999988079071)
+ok R outside wall
+ok airborne falling (-3.5, -51.768476202412984, 5.684999988079071)
+ok landed under gravity -60.0 hp 14.0
+PASS blink
+
+=== pursuit ===
+ok spawned automatically 2
+ok two reachables 2
+ok visible and glowing BlockPos{x=2, y=-60, z=7}
+ok rival's target
+ok visible and glowing BlockPos{x=8, y=-60, z=5}
+ok rival's target
+ok forward spawns
+ok client sees active rivals
+ok landed hit after 47 ticks, hp 14.32
+ok only a successful hit resets the timer
+ok spawned automatically 3
+ok two reachables 2
+ok visible and glowing BlockPos{x=10, y=-59, z=6}
+ok rival's target
+ok visible and glowing BlockPos{x=11, y=-60, z=1}
+ok rival's target
+ok client sees active rivals
+ok landed hit after 51 ticks, hp 14.32
+ok only a successful hit resets the timer
+ok spawned automatically 4
+ok two reachables 2
+ok visible and glowing BlockPos{x=10, y=-59, z=6}
+ok rival's target
+ok visible and glowing BlockPos{x=11, y=-60, z=1}
+ok rival's target
+ok both under stone ceiling
+ok fresh 3 minute timer
+ok no early warp at 3599 ticks
+ok random relocation at 3600 ticks, outside 6 blocks
+ok settled world has no exposed sky
+ok client sees active rivals
+ok landed hit after 85 ticks, hp 14.32
+ok only a successful hit resets the timer
+PASS pursuit
+
+=== wild ===
+ok hunter in native monster spawn table
+ok natural pre-upgrade mob count 71
+new=0 buffed=0 custom=0 skipped={} removed=71
+new=70 buffed=70 custom=1 skipped={} removed=141
+new=141 buffed=141 custom=1 skipped={} removed=212
+new=214 buffed=214 custom=3 skipped={} removed=285
+new=284 buffed=284 custom=3 skipped={} removed=355
+ok sufficient natural mobs
+ok all eligible newly spawned monsters are buffed
+ok custom hunters spawned without a rally
+PASS wild
+
+=== arena ===
+ok no scaled enemies at spawn
+ok real UI crafts 8 tier I
+ok actual recipe II
+ok actual recipe III
+ok actual recipe COMPASS
+ok actual recipe EYES
+ok forge 4 batches and charge 19200
+ok reject illegal batch size, no debit
+ok STRIKE level 1 charged
+ok STRIKE level 2 charged
+ok STRIKE level 3 charged
+ok STRIKE level 4 charged
+ok STRIKE level 5 charged
+ok STRIKE level 6 charged
+ok GUARD level 1 charged
+ok GUARD level 2 charged
+ok GUARD level 3 charged
+ok GUARD level 4 charged
+ok GUARD level 5 charged
+ok GUARD level 6 charged
+ok STRIDE level 1 charged
+ok STRIDE level 2 charged
+ok STRIDE level 3 charged
+ok STRIDE level 4 charged
+ok STRIDE level 5 charged
+ok STRIDE level 6 charged
+ok purchased only 7
+ok defense and health applied exactly once
+ok effective 21 melee damage
+ok stride speed
+ok automatic step up
+ok existing monsters not retroactively buffed
+ok base threat is 10 before tempering
+ok natural skeleton assigned nearest player power
+ok skeleton full health and speed scaled 56.0
+ok spawner remains vanilla
+ok passive mobs unchanged
+ok natural zombie damage scales 6.15
+ok walk toggle
+ok walk effective
+ok restored stride
+ok blink via R and badge
+ok blink distance 32.0
+ok cannot chain blink before cooldown
+ok blink blocked by wall
+ok magma rejected
+ok lava rejected
+ok spawned automatically without a confirmation
+ok combat screen cannot defer
+ok 3 high level hunters spawned
+ok rank and target
+ok rank and target
+ok rank and target
+ok real hunter kills tracked
+ok tiered hunter drops mcmod:increment_i
+ok tiered hunter drops mcmod:increment_ii
+ok tiered hunter drops mcmod:increment_iii
+ok native night spawns scaled
+ok new progress after death
+ok modifiers after respawn
+ok player save roundtrip
+ok player attributes not duplicated on reload
+ok wounded 25/40 health persists on reload
+ok monster not stacked on reload
+PASS arena
+
+=== factory ===
+ok ARM level 1 charged
+ok ARM level 2 charged
+ok named items and insufficient costs protected
+ok ARM level 3 charged
+ok stone head can harvest bare-handed
+ok stone head cannot yield diamond
+ok stone is partial until last slice
+ok break stone
+ok stone dust +64
+ok real cobble drop
+ok FOCUS level 1 charged
+ok DRIVE level 1 charged
+ok ARM level 4 charged
+ok purchased only 8
+ok V boost multiplies both paths
+ok ARM level 5 charged
+ok ARM level 6 charged
+ok ARM level 7 charged
+ok ARM level 8 charged
+ok DRIVE level 2 charged
+ok DRIVE level 3 charged
+ok DRIVE level 4 charged
+ok DRIVE level 5 charged
+ok DRIVE level 6 charged
+ok FOCUS level 2 charged
+ok FOCUS level 3 charged
+ok FOCUS level 4 charged
+ok FOCUS level 5 charged
+ok FOCUS level 6 charged
+ok FOCUS level 7 charged
+ok FOCUS level 8 charged
+ok FOCUS level 9 charged
+ok FOCUS level 10 charged
+ok sustained overdrive x256 machine x44 hand
+ok full inventory refuses order without spending
+ok paid for SOIL
+ok SOIL batch 256 saved and credited
+ok paid for TIMBER
+ok TIMBER batch 256 saved and credited
+ok paid for WHEAT
+ok WHEAT batch 256 saved and credited
+ok paid for QUARRY
+ok QUARRY batch 256 saved and credited
+ok paid for COAL
+ok COAL batch 256 saved and credited
+ok paid for IRON
+ok IRON batch 256 saved and credited
+ok paid for REDSTONE
+ok REDSTONE batch 256 saved and credited
+ok paid for GOLD
+ok GOLD batch 256 saved and credited
+ok paid for DIAMOND
+ok DIAMOND batch 256 saved and credited
+ok paid for EMERALD
+ok EMERALD batch 256 saved and credited
+ok paid for ANCIENT
+ok ANCIENT batch 256 saved and credited
+ok 512 items retained and the next 512 converted to double dust
+ok output port refuses insertion
+ok simulated extraction has no effect
+ok hopper extraction
+ok partial room leaves rest in buffer
+ok right-click collects remaining items
+ok empty-hand sneak use toggles refining
+ok refining gives twice dust and no stock
+ok redstone stops mill
+ok paused mill cannot mint dust
+ok block NBT roundtrip
+ok redstone removed restarts mill
+ok overflow mode fills free space first
+ok partially full overflow mills only excess
+ok full overflow produces dust without touching stock
+ok one batch stock before removal
+ok pick up machine
+ok machine and contents dropped once
+ok death retained upgrades and production
+ok world reopen retained player data
+ok world reopen retained real machine stock and state
+PASS factory
+
+=== route ===
+ok vanilla seed has real objectives
+ok gate 6 requires Nether
+ok no bypass and no debit
+ok stage 1 server rejects premature stronghold
+ok right click opens first batch
+ok first auto target is a mine
+ok needle property registered 0.1875
+ok 90 degree turn changes needle 0.1875 -> 0.9375
+ok target acquired from in-game item
+ok village located
+ok N opens menu
+ok home located
+ok actual advancement COMPASS
+ok client cannot request locked searches
+ok target acquired from in-game item
+ok standing above the true mine detects Y but does not grant a visit
+ok not holding compass
+ok mine grants exactly one point without holding compass
+ok only next route unlocked
+ok exploration picker updated
+ok target acquired from in-game item
+ok ruin is second stop
+ok ruin reached, no ender eyes
+ok next step visible
+ok in the Nether
+ok actual advancement NETHER
+ok gate 6 now open
+ok stage 2 fortress only
+ok level 6 charged, stronghold required
+ok target acquired from in-game item
+ok fortress found
+ok locator corresponds to an actual fortress
+ok actual advancement FORTRESS
+ok actual fortress area unlocks stronghold without eyes
+ok fortress resolves actual height
+ok forged 8 Eyes
+ok eyes preserve score
+ok expanded list
+ok target acquired from in-game item
+ok auto stronghold
+ok portal room automatic refinement
+ok all 12 portal frames found at marker
+ok forged 4 Eyes
+ok 12 forged eyes available
+ok filled natural frame, used 11
+ok actually activated the 3x3 portal
+ok actual advancement STRONGHOLD
+ok entered natural stronghold before opening End gate
+ok gate 7 now open
+ok ARM level 7 charged
+ok star needs dragon
+ok went through activated End portal
+ok exploration complete with End options
+ok actual advancement END
+end dragons=1 crystals=10
+ok target acquired from in-game item
+ok End prioritizes crystals
+ok natural Ender Dragon present
+ok compass switched to dragon
+ok final hit landed
+ok actual advancement DRAGON
+ok one-time dragon bonus
+ok actual advancement ONE_STRIKE
+ok first dragon plus one-time one-strike bonus
+ok no duplicate first reward on attach
+ok no gate after dragon
+ok ARM level 8 charged
+ok actual advancement STAR
+ok synced completion
+PASS route
+
+=== portal-default ===
+ok structure locator provided a coarse position
+ok choose a real mine first
+ok portal navigation unlocked by real mine visit
+ok legacy target has unknown elevation
+ok frame + nearby loot chest synced
+actual target BlockPos{x=-455, y=64, z=20} chest BlockPos{x=-454, y=65, z=22} height difference -2 three-dimensional distance 10
+ok both real target blocks verified
+ok exact frame, chest and coarse start survive save
+ok N opens portal picker
+ok explicit nearby search also resolves directly
+ok reopened the same world with exact coordinates still present
+ok chest fallback on dismantled ruin
+ok entering the generated ruin grants a point even without obsidian, chest or eye
+ok no false frame or chest on exhausted ruin
+ok clear removes both markers
+PASS portal
+
+=== dedicated server (NeoForge GameTestServer) ===
+PASS ruined portal exact target and fallbacks
+PASS individual unlocks and upkeep
+PASS 36864 unique plot chunks
+PASS independent inventory transactions
+PASS personal monster scaling
+PASS machine ownership and radius
+PASS independent compass history and core binding
+
+=== packaged trailhead ===
+ok non-op survival
+ok valid slot 0
+ok fresh character
+ok normal seed on grass
+ok first real 1/64 with attack held
+ok release freezes first chip
+ok G panel
+PASS mode 0
+
+=== packaged outpost ===
+ok non-op survival
+ok valid slot 5
+ok player on outpost deck
+ok saved arm and threat
+ok equipment and max HP
+ok 8 working lines and matching owners, 332 items
+ok test subject in scratch world
+ok new creeper scaled to threat 6
+ok test subject in scratch world
+ok command control remains vanilla
+ok no free powers on old map
+ok bought blink only
+ok both creepers detonated
+ok glass survived buffed blast 4/4, vanilla control 0/4
+ok R blinks from deck
+ok gravity landed on arena
+ok real production and dust after reload
+ok 8 working lines and matching owners, 360 items
+ok stock rises after restart
+ok automatic pursuit after previous save import, rank 6, 2 nearby
+distance 9.235074
+distance 9.36629
+ok G opens packaged jar
+ok hunters track THIS player without acceptance
+ok live portal
+ok used outpost portal
+ok a built Nether portal does not skip exploration
+ok built portal opens the Stage 6 arm upgrade independently of survey
+ok safe Nether arrival
+PASS mode 5
+
+=== packaged armory ===
+ok non-op survival
+ok valid slot 6
+ok equipped full II armor + 8 production lines
+ok 3 backpack tiers
+ok 8 working lines and matching owners, 303 items
+ok 27 pieces of gear
+ok server chunk still cut after import
+ok armory kit, key, food, bag page 8
+ok client sync stored cuts
+ok M switches 3 by 3
+ok G works in armory
+ok K opens abilities
+ok unlocked night vision starts off
+ok Alt opens radial wheel
+ok one tier III batch credits exactly 32 XP in player HUD
+ok actual G recipe used two diamonds from last page
+ok 8 working lines and matching owners, 331 items
+ok stock rises while wearing tier II
+ok key equipped on client
+ok first use moves mills only
+ok all 8 transferred and no original chest removed
+ok dimension registered for old world
+ok second use enters freshly added dimension
+ok 8 client-visible mills on new island
+ok domain return from old save
+PASS mode 6
+
+PASS 29 in-game scenarios + a second terrain for portal navigation (861 checks)
+PASS 7 dedicated server tests
+PASS 3 packaged demo maps (59 checks)

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["IOI", "OEO", "IOI"],
+  "key": {
+    "I": {"item":"mcmod:increment_iii"},
+    "O": {"item":"minecraft:obsidian"},
+    "E": {"item":"minecraft:ender_eye"}
+  },
+  "result": {"id":"mcmod:domain_seal","count":1}
+}

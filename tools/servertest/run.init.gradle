@@ -1,0 +1,18 @@
+// Headless GameTests. Only loaded by the opt-in verifier. Never uses run-server or the player profile.
+gradle.beforeProject { p ->
+    if (p != p.rootProject || !p.file('tools/servertest/java/dev/ender3721/mcmod/ServerChecks.java').isFile()) return
+    def qa = p.file(p.findProperty('mcmodTestRoot') ?: '.gradle/mcmod/server-tests')
+    p.layout.buildDirectory.set(p.layout.projectDirectory.dir('build/servertest'))
+    p.pluginManager.withPlugin('net.neoforged.moddev') {
+        p.sourceSets.main.java.srcDir(p.file('tools/servertest/java'))
+        p.sourceSets.main.resources.srcDir(p.file('tools/servertest/resources'))
+        p.neoForge.runs.configureEach { run ->
+            if (run.name == 'server') {
+                qa.mkdirs()
+                run.gameDirectory = qa
+                run.systemProperty 'neoforge.gameTestServer', 'true'
+                run.systemProperty 'neoforge.enabledGameTestNamespaces', 'mcmod'
+            }
+        }
+    }
+}

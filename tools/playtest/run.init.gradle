@@ -1,0 +1,40 @@
+// Opt-in integration test. Isolate the client profile, test sources and all output.
+gradle.beforeProject { p ->
+    if (p != p.rootProject || !p.file("tools/playtest/Playtest.java").isFile()) return
+    def qa = p.file(p.findProperty('mcmodTestRoot') ?: '.gradle/mcmod/playtest')
+    if(p.findProperty('testPhase') == 'score') qa = new File(qa, 'null-audio')
+    p.layout.buildDirectory.set(p.layout.projectDirectory.dir('build/playtest-client'))
+    p.pluginManager.withPlugin('net.neoforged.moddev') {
+        p.sourceSets.main.java.srcDir(p.file('tools/playtest'))
+        p.neoForge.runs.configureEach { run ->
+            if (run.name == 'client') {
+                qa.mkdirs()
+                def options = new File(qa, 'options.txt')
+                if (!options.exists()) {
+                    options.setText('''lang:zh_cn
+onboardAccessibility:false
+soundCategory_master:0.0
+pauseOnLostFocus:false
+renderDistance:5
+simulationDistance:5
+maxFps:38
+bobView:false
+enableVsync:false
+guiScale:3
+fullscreen:false
+tutorialStep:none
+''', 'UTF-8')
+                }
+                run.gameDirectory = qa
+                def config = new File(qa, 'config/fml.toml')
+                if (!config.exists()) {
+                    config.parentFile.mkdirs()
+                    config.setText("earlyWindowControl = false\n", 'UTF-8')
+                }
+                def phase = p.findProperty('testPhase') ?: 'packs'
+                run.programArguments.addAll '--width', phase == 'factory' ? '960' : '1200', '--height', '720'
+                run.systemProperty 'mcmod.check', phase
+            }
+        }
+    }
+}

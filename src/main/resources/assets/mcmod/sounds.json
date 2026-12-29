@@ -1,0 +1,32 @@
+{
+  "music.meridian.prepare": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "mcmod:music/meridian/prepare",
+        "stream": true,
+        "volume": 0.5
+      }
+    ]
+  },
+  "music.meridian.battle": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "mcmod:music/meridian/battle",
+        "stream": true,
+        "volume": 0.66
+      }
+    ]
+  },
+  "music.meridian.finale": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "mcmod:music/meridian/finale",
+        "stream": true,
+        "volume": 0.7
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "parent": "mcmod:mill",
+  "display": {
+    "icon": {
+      "id": "minecraft:comparator",
+      "count": 1
+    },
+    "title": {
+      "translate": "mcmod.deed.drive"
+    },
+    "description": {
+      "translate": "mcmod.desc.drive"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "step": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

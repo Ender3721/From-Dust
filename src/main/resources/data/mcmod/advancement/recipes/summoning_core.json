@@ -1,0 +1,20 @@
+{
+  "criteria": {
+    "acquired": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mcmod:increment_block_iii"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "mcmod:summoning_core",
+      "mcmod:unpack_increment_iii"
+    ]
+  }
+}

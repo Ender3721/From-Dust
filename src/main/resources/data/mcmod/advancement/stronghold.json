@@ -1,0 +1,24 @@
+{
+  "parent": "mcmod:eyes",
+  "display": {
+    "icon": {
+      "id": "minecraft:end_portal_frame",
+      "count": 1
+    },
+    "title": {
+      "translate": "mcmod.deed.stronghold"
+    },
+    "description": {
+      "translate": "mcmod.desc.stronghold"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "step": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

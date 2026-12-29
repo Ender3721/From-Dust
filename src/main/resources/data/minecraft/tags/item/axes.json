@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mcmod:increment_axe_i",
+    "mcmod:increment_axe_ii",
+    "mcmod:increment_axe_iii",
+    "mcmod:final_axe"
+  ]
+}

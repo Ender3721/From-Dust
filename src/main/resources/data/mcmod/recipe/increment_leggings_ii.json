@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["III", "I I", "I I"],
+  "key": {"I": {"item":"mcmod:increment_ii"}},
+  "result": {"id":"mcmod:increment_leggings_ii","count":1}
+}

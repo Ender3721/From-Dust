@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "acquired": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "mcmod:final_ingot"
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "mcmod:final_sword",
+      "mcmod:final_pickaxe",
+      "mcmod:final_axe",
+      "mcmod:final_shovel",
+      "mcmod:final_hoe",
+      "mcmod:final_helmet",
+      "mcmod:final_chestplate",
+      "mcmod:final_leggings",
+      "mcmod:final_boots",
+      "mcmod:final_pack"
+    ]
+  }
+}

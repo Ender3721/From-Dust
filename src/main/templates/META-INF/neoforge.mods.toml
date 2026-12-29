@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="${mod_license}"
+
+[[mixins]]
+config="mcmod.mixins.json"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="${mod_authors}"
+description='''寸土工坊 · From Dust
+从第一块土的 1/64 到屠龙。G 管理工坊，M 切换范围挖掘，R 瞬移。用增量锭锻造装备、加速生产。
+Shave your first 1/64 block. Use G to build mills, forge ingots and grow stronger. Blink with R at Stride II. Hunt empowered enemies and navigate to the dragon.'''
+
+[[dependencies.${mod_id}]]
+modId="neoforge"
+type="required"
+versionRange="[${neo_version},)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.${mod_id}]]
+modId="minecraft"
+type="required"
+versionRange="[${minecraft_version}]"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "got_iii": {"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":"mcmod:increment_iii"}]}},
+    "got_key": {"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":"mcmod:increment_domain"}]}}
+  },
+  "requirements": [["got_iii","got_key"]],
+  "rewards":{"recipes":["mcmod:domain_seal"]}
+}

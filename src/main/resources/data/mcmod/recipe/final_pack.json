@@ -1,0 +1,21 @@
+{
+  "type": "mcmod:upgrade_pack",
+  "category": "equipment",
+  "pattern": [
+    "III",
+    "ICI",
+    "III"
+  ],
+  "key": {
+    "I": {
+      "item": "mcmod:final_ingot"
+    },
+    "C": {
+      "item": "mcmod:advanced_pack"
+    }
+  },
+  "result": {
+    "id": "mcmod:final_pack",
+    "count": 1
+  }
+}

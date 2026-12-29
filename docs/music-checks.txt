@@ -1,0 +1,89 @@
+Meridian music editing and playback checks
+
+Python 313
+PASS prepare unedited audio exact, MIDI round-trip and instrument render 267 notes
+PASS battle unedited audio exact, MIDI round-trip and instrument render 1030 notes
+PASS finale unedited audio exact, MIDI round-trip and instrument render 1375 notes
+PASS original mix pitch edit at 14 s and unchanged audio outside edited region
+PASS sequential and fractional cuts, crossing notes and exact MIDI duration
+PASS range drag, numeric cut of bars 5 through 8, 80 to 70 seconds, rollback and redo
+PASS draw, drag, resize, velocity, duplicate, transpose octave, delete, undo and redo
+PASS box select, copy to new track, instrument, gain, solo, mute, tempo and mix
+PASS isolated note instrument change, undo and cello/guitar location markers
+PASS cue tabs, 14s/50s locations, A/B listening, range looping, pause and reset
+PASS save, history, reopen and MIDI/JSON/WAV/Ogg exports independent of game
+PASS apply exactly one cue, automatic backup, optional pack, restore master and reopen projects
+PASS tabs, per-cue mix, undo and reload
+PASS silent transport, seek, pause, resume, live volume and loop
+PASS WAV, MP3, FLAC and Ogg imports, mono resample and Vorbis passthrough
+PASS backup, project and preview pack, other sounds preserved
+PASS restore to preview, apply and reopen
+PASS stale editor and foreign pack refused, locked-file rollback
+Python 314
+PASS prepare unedited audio exact, MIDI round-trip and instrument render 267 notes
+PASS battle unedited audio exact, MIDI round-trip and instrument render 1030 notes
+PASS finale unedited audio exact, MIDI round-trip and instrument render 1375 notes
+PASS original mix pitch edit at 14 s and unchanged audio outside edited region
+PASS sequential and fractional cuts, crossing notes and exact MIDI duration
+PASS range drag, numeric cut of bars 5 through 8, 80 to 70 seconds, rollback and redo
+PASS draw, drag, resize, velocity, duplicate, transpose octave, delete, undo and redo
+PASS box select, copy to new track, instrument, gain, solo, mute, tempo and mix
+PASS isolated note instrument change, undo and cello/guitar location markers
+PASS cue tabs, 14s/50s locations, A/B listening, range looping, pause and reset
+PASS save, history, reopen and MIDI/JSON/WAV/Ogg exports independent of game
+PASS apply exactly one cue, automatic backup, optional pack, restore master and reopen projects
+PASS tabs, per-cue mix, undo and reload
+PASS silent transport, seek, pause, resume, live volume and loop
+PASS WAV, MP3, FLAC and Ogg imports, mono resample and Vorbis passthrough
+PASS backup, project and preview pack, other sounds preserved
+PASS restore to preview, apply and reopen
+PASS stale editor and foreign pack refused, locked-file rollback
+
+qa/check-score
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.5
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+DUST_CHECK ok one personal final boss
+DUST_CHECK ok last echo wakes clock before music change
+DUST_CHECK stream mcmod:music.meridian.battle gain 0.66
+DUST_CHECK ok one music stream mcmod:music.meridian.battle after 2 trial starts
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.5
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 3 trial starts
+DUST_CHECK ok music slider mutes the trial
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.5
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 4 trial starts
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.37
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 5 trial starts
+DUST_CHECK ok music resumes streaming on resource reload
+DUST_CHECK stream mcmod:music.meridian.finale gain 0.7
+DUST_CHECK ok one music stream mcmod:music.meridian.finale after 6 trial starts
+DUST_CHECK stream minecraft:music.game gain 1.0
+DUST_CHECK ok one physical music channel throughout all switches and reload
+DUST_CHECK ok no trial music after exit
+DUST_CHECK ok vanilla music selection restored
+DUST_CHECK PASS score
+loop-test/check-score
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.5
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+DUST_CHECK ok one personal final boss
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+DUST_CHECK stream mcmod:music.meridian.prepare gain 0.5
+DUST_CHECK ok one music stream mcmod:music.meridian.prepare after 2 trial starts
+DUST_CHECK ok one music stream across natural loop
+DUST_CHECK ok can exit during the second pass
+DUST_CHECK stream minecraft:music.game gain 0.4
+DUST_CHECK ok no trial stream after leaving loop
+DUST_CHECK PASS score
+qa/check-waves
+DUST_CHECK ok one personal final boss
+DUST_CHECK ok one survivor keeps phase I asleep
+DUST_CHECK ok slow final clear wakes phase I immediately with 288 ticks left
+DUST_CHECK ok clock takes damage in the exact tick of the last kill
+DUST_CHECK ok client sees awake phase I with no remaining countdown
+DUST_CHECK ok older wave clear cannot wake the clock
+DUST_CHECK ok discard cannot trigger an early wake
+DUST_CHECK ok phase I wakes naturally if wave five is incomplete
+DUST_CHECK PASS waves

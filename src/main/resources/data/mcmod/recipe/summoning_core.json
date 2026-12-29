@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "BBB",
+    "BDB",
+    "BBB"
+  ],
+  "key": {
+    "B": {
+      "item": "mcmod:increment_block_iii"
+    },
+    "D": {
+      "item": "mcmod:increment_domain"
+    }
+  },
+  "result": {
+    "id": "mcmod:summoning_core",
+    "count": 1
+  }
+}

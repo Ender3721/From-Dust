@@ -1,0 +1,12 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven { url = 'https://maven.neoforged.net/releases' }
+    }
+}
+
+rootProject.name = 'McMod'
+
+// Preserve line endings and local-file exclusions when the source ZIP is put under Git.
+org.apache.tools.ant.DirectoryScanner.removeDefaultExclude('**/.gitattributes')
+org.apache.tools.ant.DirectoryScanner.removeDefaultExclude('**/.gitignore')

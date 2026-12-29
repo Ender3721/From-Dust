@@ -1,0 +1,23 @@
+name: "玩法建议或开发提案 · Idea or playtest report"
+description: "说说哪一步让你卡住，或者你想做的功能。Suggest a change or share playtest feedback."
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: "你在什么场景遇到了什么问题？ · What happened during play?"
+      placeholder: "在生存开局攒到 64 微尘后，我没发现可以按 G …"
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: "希望看到怎样的变化？ · What would improve it?"
+      description: "可以写一个具体例子、改动思路或验收方法。Examples, design sketches and test cases are welcome."
+  - type: checkboxes
+    id: participation
+    attributes:
+      label: "愿意参与哪部分？ · Interested in helping?"
+      options:
+        - label: "实现或测试代码 · Code or tests"
+        - label: "试玩、翻译或美术 · Playtesting, localization or art"

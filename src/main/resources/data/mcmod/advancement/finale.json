@@ -1,0 +1,24 @@
+{
+  "parent": "mcmod:dragon",
+  "display": {
+    "icon": {
+      "id": "mcmod:increment_forge",
+      "count": 1
+    },
+    "title": {
+      "translate": "mcmod.deed.finale"
+    },
+    "description": {
+      "translate": "mcmod.desc.finale"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "step": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

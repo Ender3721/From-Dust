@@ -1,0 +1,5 @@
+{
+  "criteria": {"got_ingot": {"trigger":"minecraft:inventory_changed",
+    "conditions":{"items":[{"items":"mcmod:increment_i"}]}}},
+  "rewards":{"recipes":["mcmod:increment_sword_i", "mcmod:increment_pickaxe_i", "mcmod:increment_axe_i", "mcmod:increment_shovel_i", "mcmod:increment_hoe_i", "mcmod:increment_helmet_i", "mcmod:increment_chestplate_i", "mcmod:increment_leggings_i", "mcmod:increment_boots_i", "mcmod:increment_pack"]}
+}

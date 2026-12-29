@@ -1,0 +1,24 @@
+{
+  "parent": "mcmod:first",
+  "display": {
+    "icon": {
+      "id": "mcmod:soil_mill",
+      "count": 1
+    },
+    "title": {
+      "translate": "mcmod.deed.mill"
+    },
+    "description": {
+      "translate": "mcmod.desc.mill"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "step": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

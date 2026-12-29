@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["IEI", "DCD", "IEI"],
+  "key": {
+    "I": {"item":"mcmod:increment_iii"},
+    "E": {"item":"minecraft:ender_eye"},
+    "C": {"item":"minecraft:ender_chest"},
+    "D": {"item":"minecraft:diamond"}
+  },
+  "result": {"id":"mcmod:increment_domain","count":1}
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mcmod:increment_helmet_i",
+    "mcmod:increment_helmet_ii",
+    "mcmod:increment_helmet_iii",
+    "mcmod:final_helmet"
+  ]
+}

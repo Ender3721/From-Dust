@@ -1,0 +1,24 @@
+{
+  "parent": "mcmod:end",
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_egg",
+      "count": 1
+    },
+    "title": {
+      "translate": "mcmod.deed.dragon"
+    },
+    "description": {
+      "translate": "mcmod.desc.dragon"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "step": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

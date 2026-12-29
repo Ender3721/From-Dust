@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mcmod:increment_boots_i",
+    "mcmod:increment_boots_ii",
+    "mcmod:increment_boots_iii",
+    "mcmod:final_boots"
+  ]
+}

@@ -1,0 +1,43 @@
+name: "问题反馈 · Bug report"
+description: "告诉我们怎么复现崩溃、存档异常或玩法问题。Share a reproducible problem."
+labels: ["bug"]
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: "游戏环境 · Environment"
+      placeholder: "Minecraft 1.21.1 / NeoForge 21.1.132 / From Dust 0.10.2 / Java 21 / Windows"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: "游玩方式 · Game mode"
+      options:
+        - "单人 · Single player"
+        - "局域网 · LAN"
+        - "独立服务端 · Dedicated server"
+        - "开发或构建 · Development or build"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "重现步骤 · Steps to reproduce"
+      description: "从哪个世界开始？当时在做什么？Which world and actions trigger the issue?"
+      placeholder: |
+        1. 进入试炼工坊，打开高级背包第 8 页
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "期望结果与实际结果 · Expected and actual behavior"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "补充信息 · Screenshots, related mods or log excerpt"
+      description: "请隐藏用户名、本地路径、服务器地址和令牌。Redact personal details and tokens. Do not upload saves or full logs."

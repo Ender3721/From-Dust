@@ -1,0 +1,30 @@
+gradle.beforeProject { p ->
+    if (p != p.rootProject) return
+    def area = p.file('tools/packagetest')
+    def qa = p.file(p.property('mcmodTestRoot')).canonicalFile
+    def jar = new File(qa, "mods/mcmod-${p.property('mod_version')}.jar")
+    if (!qa.name.startsWith('packaged-probe-') || !new File(qa,'.mcmod-test').isFile() || !jar.isFile()
+            || p.findProperty('mod_id')!='dust_verifier') throw new GradleException('Use tools/packagetest/verify.ps1')
+    p.layout.buildDirectory.set(p.layout.projectDirectory.dir('build/packagetest'))
+    p.afterEvaluate {
+        p.tasks.named('generateModMetadata').configure {
+            filter { String line -> (line.trim() == '[[mixins]]' || line.contains('mcmod.mixins.json')) ? null : line }
+        }
+    }
+    p.pluginManager.withPlugin('net.neoforged.moddev') {
+        p.sourceSets.main.java.setSrcDirs([new File(area, 'java')])
+        p.sourceSets.main.resources.exclude('assets/mcmod/**','data/**','from_dust.png','mcmod.mixins.json')
+        p.dependencies.add('compileOnly',p.files(jar))
+        p.neoForge.runs.configureEach { run ->
+            if (run.name == 'client') {
+                run.gameDirectory = qa
+                run.systemProperty 'mcmod.probeDir', qa.path
+                if (p.hasProperty('migrationProbe')) {
+                    run.programArguments.addAll '--quickPlaySingleplayer', 'MigrationCheck'
+                    run.systemProperty 'mcmod.verifyMigration', 'true'
+                }
+                run.programArguments.addAll '--width', '1200', '--height', '720'
+            }
+        }
+    }
+}

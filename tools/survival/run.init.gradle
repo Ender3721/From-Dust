@@ -1,0 +1,37 @@
+// Opt-in integration test. Isolate the client profile, test sources and all output.
+gradle.beforeProject { p ->
+    if (p != p.rootProject || !p.file("tools/survival/SurvivalRun.java").isFile()) return
+    def qa = p.file(p.findProperty('mcmodTestRoot') ?: '.gradle/mcmod/survival')
+    p.layout.buildDirectory.set(p.layout.projectDirectory.dir('build/survival'))
+    p.pluginManager.withPlugin('net.neoforged.moddev') {
+        p.sourceSets.main.java.srcDir(p.file('tools/survival'))
+        p.neoForge.runs.configureEach { run ->
+            if (run.name == 'client') {
+                qa.mkdirs()
+                def options = new File(qa, 'options.txt')
+                if (!options.exists()) {
+                    options.setText('''lang:zh_cn
+onboardAccessibility:false
+soundCategory_master:0.0
+pauseOnLostFocus:false
+renderDistance:3
+simulationDistance:5
+maxFps:30
+enableVsync:false
+guiScale:3
+fullscreen:false
+tutorialStep:none
+''', 'UTF-8')
+                }
+                def config = new File(qa, 'config/fml.toml')
+                if (!config.exists()) {
+                    config.parentFile.mkdirs()
+                    config.setText("earlyWindowControl = false\n", 'UTF-8')
+                }
+                run.gameDirectory = qa
+                run.systemProperty 'mcmod.survivalTest', 'true'
+                run.systemProperty 'mcmod.productionOnly', p.hasProperty('productionOnly').toString()
+            }
+        }
+    }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "mcmod:chest_bottles",
+  "conditions": [],
+  "small_per_10000": 1250,
+  "medium_per_10000": 50
+}

@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "mcmod:increment_sword_i",
+    "mcmod:increment_sword_ii",
+    "mcmod:increment_sword_iii",
+    "mcmod:final_sword"
+  ]
+}

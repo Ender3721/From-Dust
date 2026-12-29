@@ -1,0 +1,734 @@
+From Dust 0.10.1 | MC 1.21.1 | NeoForge 21.1.132
+Isolated development scenarios, server tests and packaged demo checks. See docs/验证记录-0.10.1.md for scope.
+Final JAR SHA-256 364e624f8a2c34bb021e697dbf74af10089d8f6142b9096e9657cdf7873d703d
+
+=== JUnit ===
+PASS dev.ender3721.mcmod.DomainEntryTest (1)
+PASS dev.ender3721.mcmod.DustLedgerTest (5)
+PASS dev.ender3721.mcmod.EconomyTest (14)
+PASS dev.ender3721.mcmod.TemperingTest (3)
+PASS dev.ender3721.mcmod.TrialWavesTest (5)
+
+=== NeoForge GameTest ===
+PASS personal trial wallets, phase reset, manual full offhand pack and bulk rewards
+PASS independent inventory transactions
+PASS personal monster scaling
+PASS creative and survival wallets, cooldown, overflow, both trial phases and spectators
+PASS ruined portal exact target and fallbacks
+PASS individual unlocks and upkeep
+PASS four server-authoritative telegraphs
+PASS independent compass history and core binding
+PASS 36864 unique plot chunks
+PASS machine ownership, final pack collection and radius
+
+=== outcome ===
+ok paid powers before the ritual
+ok in the shared domain
+ok ordinary right click places without auto-start
+ok right-click opens trial and consumes exactly one core
+ok collision is not a kill or exit
+ok first star targets the stationary owner
+ok full health unarmored player survives the actual first star at 15/20
+ok temporary defensive temper
+ok real damage ignores defense, tempering, resistance and gold hearts hit 1
+ok real damage ignores defense, tempering, resistance and gold hearts hit 2
+ok real damage ignores defense, tempering, resistance and gold hearts hit 3
+ok fourth strike triggers explicit defeat
+ok defeat cannot mint victory rewards
+ok all 24 mills returned
+ok bulk items escrowed
+ok ordinary right click places without auto-start
+ok right-click opens trial and consumes exactly one core
+ok collision is not a kill or exit
+ok first star targets the stationary owner
+ok dodge between spokes
+ok dodged star leaves fight active
+ok a carried final pack holds the second return for one click without filling inventory
+ok claim action is in chat
+ok single click sent reclaim to final pack
+ok all 22488 items are synced to the real client bag
+ok repeat click cannot double pay
+ok ordinary right click places without auto-start
+ok right-click opens trial and consumes exactly one core
+ok second factory hit with the previously filled pack sealed
+ok victory queues 24 mills, 12288 iron, one forge and 12 ingots together
+ok claim action is in chat
+ok single click sent reclaim to final pack
+ok one click merges the new returns and both prizes into the same client pack
+ok victory click only pays once
+PASS outcome
+
+=== collision ===
+ok paid powers before the ritual
+ok in the shared domain
+ok any legal location including elevated far side usable
+ok player rerouted to clear standing space
+ok one personal final boss
+ok five-minute reset and no carried skills 6000
+ok wallet and all equipment sealed
+ok frozen balance and no inventory data leaks
+ok sleep immunity
+ok normal building and plot ownership in trial
+ok transmission reset to x1
+ok physical crafting table by landing
+ok works without any factory
+ok autosave stores original progress for crash recovery
+ok saved bag and refined sword are lossless
+ok clear spawn and no overlap
+ok awake phase one cannot break
+ok phase two production protected during 60s rest
+ok physical second phase collision removed machine
+ok other player's machine and chest never damaged
+ok no collectible loot during trial
+ok lossless private recovery from the sealed trial
+ok no early claim
+ok abandon ends trial and returns machines
+ok only empty slot gets machine first, stock retained
+ok offline vault survives save and rejoin
+ok first free slot reclaims 64
+ok reclaim exact remaining 27 and no loss
+ok claim is idempotent
+PASS collision
+
+=== waves ===
+ok paid powers before the ritual
+ok in the shared domain
+ok ordinary right click places without auto-start
+ok right-click opens trial and consumes exactly one core
+ok one personal final boss
+ok five-minute reset and no carried skills 5969
+ok wallet and all equipment sealed
+ok frozen balance and no inventory data leaks
+ok sleep immunity
+ok normal building and plot ownership in trial
+ok transmission reset to x1
+ok physical crafting table by landing
+ok works without any factory
+ok autosave stores original progress for crash recovery
+ok saved bag and refined sword are lossless
+ok upgrades available with wave clock running
+ok phase 1 wave 1 count 2
+ok stronger and owner-only rank 1
+ok mixed roles for wave 1
+ok echo cannot harm guest
+ok resting clock remains invulnerable
+ok echo closes gap and lands normal damage
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.clock_echo 1
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.trial_hunter 1
+ok exact quick clear bonus 360 ticks, no skipped wave
+ok starter kit from two echo kills
+ok phase 1 wave 2 count 2
+ok stronger and owner-only rank 2
+ok mixed roles for wave 2
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.clock_echo 2
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.clock_shard 2
+ok exact quick clear bonus 360 ticks, no skipped wave
+ok phase 1 wave 3 count 3
+ok stronger and owner-only rank 3
+ok mixed roles for wave 3
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.clock_echo 3
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.trial_hunter 3
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.clock_shard 3
+ok exact quick clear bonus 360 ticks, no skipped wave
+ok phase 1 wave 4 count 3
+ok stronger and owner-only rank 4
+ok mixed roles for wave 4
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.clock_echo 4
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.trial_hunter 4
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.clock_shard 4
+ok exact quick clear bonus 360 ticks, no skipped wave
+ok phase 1 wave 5 count 4
+ok stronger and owner-only rank 5
+ok mixed roles for wave 5
+ok owner defeated entity.mcmod.clock_echo 5
+ok owner defeated entity.mcmod.trial_hunter 5
+ok owner defeated entity.mcmod.clock_echo 5
+ok one survivor keeps phase I asleep
+ok owner defeated entity.mcmod.clock_shard 5
+ok slow final clear wakes phase I immediately with 288 ticks left
+ok clock takes damage in the exact tick of the last kill
+ok client sees awake phase I with no remaining countdown
+ok all first-phase materials
+ok phase transition preserves ingots but resets the swarm
+ok phase two grace
+ok phase 2 wave 1 count 2
+ok stronger and owner-only rank 6
+ok mixed roles for wave 1
+ok echo cannot harm guest
+ok resting clock remains invulnerable
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.clock_echo 1
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.trial_hunter 1
+ok exact quick clear bonus 40 ticks, no skipped wave
+ok phase 2 wave 2 count 2
+ok stronger and owner-only rank 7
+ok mixed roles for wave 2
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.clock_echo 2
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.clock_shard 2
+ok exact quick clear bonus 40 ticks, no skipped wave
+ok phase 2 wave 3 count 3
+ok stronger and owner-only rank 8
+ok mixed roles for wave 3
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.clock_echo 3
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.trial_hunter 3
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.clock_shard 3
+ok exact quick clear bonus 40 ticks, no skipped wave
+ok phase 2 wave 4 count 3
+ok stronger and owner-only rank 9
+ok mixed roles for wave 4
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.clock_echo 4
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.trial_hunter 4
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.clock_shard 4
+ok exact quick clear bonus 40 ticks, no skipped wave
+ok phase 2 wave 5 count 4
+ok stronger and owner-only rank 10
+ok mixed roles for wave 5
+ok owner defeated entity.mcmod.clock_echo 5
+ok owner defeated entity.mcmod.trial_hunter 5
+ok owner defeated entity.mcmod.clock_echo 5
+ok slow or partial clear does not shorten the clock
+ok removal is not a kill
+ok awake clock has no old minions
+ok phase I overlap fixture
+ok wave four stragglers and last wave coexist
+ok owner defeated entity.mcmod.clock_echo 4
+ok owner defeated entity.mcmod.trial_hunter 4
+ok owner defeated entity.mcmod.clock_shard 4
+ok older wave clear cannot wake the clock
+ok owner defeated entity.mcmod.clock_echo 5
+ok owner defeated entity.mcmod.trial_hunter 5
+ok owner defeated entity.mcmod.clock_echo 5
+ok owner defeated entity.mcmod.clock_shard 5
+ok only wave five clears phase I rest
+ok final wave timeout fixture
+ok owner defeated entity.mcmod.clock_echo 5
+ok owner defeated entity.mcmod.trial_hunter 5
+ok owner defeated entity.mcmod.clock_echo 5
+ok discard cannot trigger an early wake
+ok phase I wakes naturally if wave five is incomplete
+ok owner defeated entity.mcmod.clock_echo 2
+ok shard targets challenger only
+ok shard telegraphs before hitting
+ok uncovered stationary target takes ranged damage
+ok owner defeated entity.mcmod.clock_echo 2
+ok shard targets challenger only
+ok shot has locked on
+ok sidestepping dodges the locked bolt
+ok owner defeated entity.mcmod.clock_echo 2
+ok shard targets challenger only
+ok shot locked before cover
+ok solid cover stops a locked shot
+ok active enemies at abandon
+ok abort clears all remaining echoes
+ok permanent progression restored
+ok permanent balance restored
+ok exact bag, armor, offhand, weapon and effects restored
+ok exactly 12 final ingots on victory only
+ok correct reward count on interruption
+ok temporary ingots cleared
+PASS waves
+
+=== finale ===
+ok paid powers before the ritual
+ok in the shared domain
+ok ordinary right click places without auto-start
+ok right-click opens trial and consumes exactly one core
+ok one personal final boss
+ok five-minute reset and no carried skills 5951
+ok wallet and all equipment sealed
+ok frozen balance and no inventory data leaks
+ok sleep immunity
+ok normal building and plot ownership in trial
+ok transmission reset to x1
+ok physical crafting table by landing
+ok autosave stores original progress for crash recovery
+ok saved bag and refined sword are lossless
+ok auto panel
+ok boss rests at HP 1000.0
+ok reset starts from zero
+ok both stages start with drive zero
+ok new factories cover upgrades with 10861920 in phase 1 at 5500
+ok G open automatically
+ok material exemption on panel
+ok normal G purchase
+ok G bulk with every material and gate waived
+ok guard, strike and transmission repurchased from real output
+ok unlock temporary tempering
+ok actual G maximum purchase 3
+ok no changes to sealed balance
+ok running factory still feeds a chest
+ok even full power cannot skip rest
+ok exposed mill still runs through both rests
+real spawn P1 wave 1 at 600, clock 5400, health 30.0 balance 3083152
+ok exact live spawn schedule
+real spawn P1 wave 2 at 1320, clock 4320, health 30.0 balance 906352
+ok exact live spawn schedule
+real spawn P1 wave 3 at 2040, clock 3240, health 34.0 balance 794592
+ok exact live spawn schedule
+real spawn P1 wave 4 at 2760, clock 2160, health 40.0 balance 5527392
+ok exact live spawn schedule
+real spawn P1 wave 5 at 3480, clock 1080, health 40.0 balance 9223152
+ok exact live spawn schedule
+ok final kill P1 remaining 1023 -> 0 in same tick
+woke P1 actual 3538 fast bonus 2463 killed 14 hp 40.0 temper 159
+ok five waves and adjusted wakeup in server ticks 3538
+ok no minions survive wakeup
+ok visitor and environment cannot steal fight
+ok health on wake
+telegraph 1 HP 40.0
+ok two III ingots at boss reward step 1
+ok two III ingots at boss reward step 2
+telegraph 2 HP 30.47574
+ok two III ingots at boss reward step 3
+ok two III ingots at boss reward step 4
+telegraph 3 HP 21.118149
+ok two III ingots at boss reward step 5
+ok half health resets drive to x1 and keeps 12 wave plus 10 boss ingots
+ok exact half-health stop, second reset and 1200 tick clock
+ok phase two wipes the first trial wallet and purchases
+ok first phase casts all spells and actually hurts the owner
+ok boss rests at HP 500.0
+ok reset starts from zero
+ok both stages start with drive zero
+ok new factories cover upgrades with 11353920 in phase 2 at 700
+ok G open automatically
+ok material exemption on panel
+ok normal G purchase
+ok G bulk with every material and gate waived
+ok guard, strike and transmission repurchased from real output
+ok unlock temporary tempering
+ok actual G maximum purchase 11
+ok no changes to sealed balance
+ok running factory still feeds a chest
+ok even full power cannot skip rest
+ok exposed mill still runs through both rests
+real spawn P2 wave 1 at 600, clock 600, health 30.0 balance 15152
+ok exact live spawn schedule
+real spawn P2 wave 2 at 680, clock 480, health 30.0 balance 82272
+ok exact live spawn schedule
+real spawn P2 wave 3 at 760, clock 360, health 30.0 balance 82272
+ok exact live spawn schedule
+real spawn P2 wave 4 at 840, clock 240, health 30.0 balance 951392
+ok exact live spawn schedule
+real spawn P2 wave 5 at 920, clock 120, health 30.0 balance 951392
+ok exact live spawn schedule
+ok final kill P2 remaining 60 -> 20 in same tick
+woke P2 actual 1000 fast bonus 200 killed 14 hp 26.23728 temper 31
+ok five waves and adjusted wakeup in server ticks 1000
+ok no minions survive wakeup
+ok visitor and environment cannot steal fight
+ok health on wake
+telegraph 4 HP 26.23728
+telegraph 3 HP 16.65808
+ok two III ingots at boss reward step 6
+telegraph 2 HP 15.578878
+telegraph 1 HP 13.499678
+ok two III ingots at boss reward step 7
+ok two III ingots at boss reward step 8
+ok two III ingots at boss reward step 9
+ok all 18 bonus III ingots paid and cleared on victory
+ok on kill exact original balance, no extra trial dust
+ok star spell and real incoming damage
+ok owner killed the boss, outcome is victory
+ok permanent progression restored
+ok permanent balance restored
+ok exact bag, armor, offhand, weapon and effects restored
+ok exactly 12 final ingots on victory only
+ok correct reward count on victory
+ok one victory, spare trial funds released from play
+ok unrelated machine and chest undamaged
+ok real star rush returned exactly 1 mill and 37 emeralds on victory
+ok visitor safe
+ok no duplicate reward
+PASS finale
+
+=== trialcraft ===
+ok paid powers before the ritual
+ok in the shared domain
+ok ordinary right click places without auto-start
+ok right-click opens trial and consumes exactly one core
+ok one personal final boss
+ok five-minute reset and no carried skills 6000
+ok wallet and all equipment sealed
+ok frozen balance and no inventory data leaks
+ok sleep immunity
+ok normal building and plot ownership in trial
+ok transmission reset to x1
+ok physical crafting table by landing
+ok works without any factory
+ok autosave stores original progress for crash recovery
+ok saved bag and refined sword are lossless
+ok only the owner can take factory products
+ok mill x1 measured 1 wheat and 22 dust (expected 22, equipment 0%, forging 0%)
+ok ordinary use collects real wheat
+ok can re-buy transmission without iron and redstone
+ok mill x4 measured 4 wheat and 88 dust (expected 88, equipment 0%, forging 0%)
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.clock_echo 1
+ok no bonus for a partial clear
+ok owner defeated entity.mcmod.trial_hunter 1
+ok exact quick clear bonus 360 ticks, no skipped wave
+ok owner opens actual Minecraft workbench
+ok found ingredient mcmod:increment_i
+ok found ingredient minecraft:stick
+ok ordinary 3x3 recipe result mcmod:increment_sword_i
+ok crafted mcmod:increment_sword_i
+ok found ingredient minecraft:wheat
+ok ordinary 3x3 recipe result minecraft:bread
+ok crafted minecraft:bread
+ok purchase food conversion inside trial
+ok new bread converted to steak with trial dust
+ok phase two resets transmission, dust and temporary unlocks
+ok crafted gear, food and ingots persist into second phase
+ok mill x1 measured 1 wheat and 22 dust (expected 22, equipment 0%, forging 0%)
+ok found ingredient mcmod:increment_i
+ok found ingredient minecraft:stick
+ok unclaimed crafting result during exit
+ok exit with workbench open
+ok no trial kit or workbench cursor leaks to restored backpack
+ok unused machine output returned
+ok permanent progression restored
+ok permanent balance restored
+ok exact bag, armor, offhand, weapon and effects restored
+ok exactly 12 final ingots on victory only
+ok correct reward count on interruption
+ok mill x64 measured 64 wheat and 2269 dust (expected 2269, equipment 30%, forging 24%)
+PASS trialcraft
+
+=== trial ===
+ok paid powers before the ritual
+ok in the shared domain
+ok throwing ingots is not required
+ok old offering ritual disabled
+ok centre accepts ordinary block
+ok blocked centre reroutes
+ok ordinary right click places without auto-start
+ok visitor cannot start or break core
+ok owner may recover unactivated token
+ok left click recovers one core
+ok ordinary right click places without auto-start
+ok peaceful leaves the placed core intact
+ok right-click opens trial and consumes exactly one core
+ok one personal final boss
+ok five-minute reset and no carried skills 5952
+ok wallet and all equipment sealed
+ok frozen balance and no inventory data leaks
+ok sleep immunity
+ok normal building and plot ownership in trial
+ok transmission reset to x1
+ok physical crafting table by landing
+ok works without any factory
+ok autosave stores original progress for crash recovery
+ok saved bag and refined sword are lossless
+ok temporary wallet
+ok normal item pickup during trial
+ok abort is idempotent
+ok permanent progression restored
+ok permanent balance restored
+ok exact bag, armor, offhand, weapon and effects restored
+ok exactly 12 final ingots on victory only
+ok correct reward count on interruption
+ok ordinary right click places without auto-start
+ok right-click opens trial and consumes exactly one core
+ok one personal final boss
+ok five-minute reset and no carried skills 5950
+ok wallet and all equipment sealed
+ok frozen balance and no inventory data leaks
+ok sleep immunity
+ok normal building and plot ownership in trial
+ok transmission reset to x1
+ok physical crafting table by landing
+ok works without any factory
+ok autosave stores original progress for crash recovery
+ok saved bag and refined sword are lossless
+ok fatal attack safely exits
+ok permanent progression restored
+ok permanent balance restored
+ok exact bag, armor, offhand, weapon and effects restored
+ok exactly 12 final ingots on victory only
+ok correct reward count on interruption
+ok ordinary right click places without auto-start
+ok right-click opens trial and consumes exactly one core
+ok one personal final boss
+ok five-minute reset and no carried skills 5953
+ok wallet and all equipment sealed
+ok frozen balance and no inventory data leaks
+ok sleep immunity
+ok normal building and plot ownership in trial
+ok transmission reset to x1
+ok physical crafting table by landing
+ok works without any factory
+ok autosave stores original progress for crash recovery
+ok saved bag and refined sword are lossless
+ok permanent progression restored
+ok permanent balance restored
+ok exact bag, armor, offhand, weapon and effects restored
+ok exactly 12 final ingots on victory only
+ok correct reward count on interruption
+ok disconnect leaves no live boss
+ok no ingot reimbursements after valid summon
+PASS trial
+
+=== domain ===
+ok dimension loaded
+ok real 3x3 domain recipe
+ok only two owned nearby machines
+ok no foreign stock, mode or breaking in overworld
+ok distinct chunk-aligned plots
+ok precisely 3x3 chunks
+ok plot protected, owner may build at the center
+ok foreign plot rejected
+ok not enough space aborts before mutation
+ok duplicate source rejected before removal
+ok vetoed dimension transfer rolls all mills back
+ok restored original data
+ok right click starts an animation without moving machines
+ok no pending travel persists on disk
+ok second use does not restart or repeat travel
+ok client has live entry animation
+ok mills stay active until collapse
+ok both machines and owner arrive together at a clear landing
+ok inventory and domain key preserved
+ok foreign and distant machines untouched
+ok chest untouched
+ok no stock spilled
+ok occupied bay untouched
+ok preserved owner and location
+ok preserved owner and location
+ok exactly two live machines in domain
+ok preserved exact horizontal offsets and height difference
+ok stock, accrued work and fraction preserved
+ok visitor cannot use or break a mill
+ok can return with the domain command
+ok putting key away cancels transfer
+ok machine exports to chest while owner is in overworld
+ok nine ticking tickets with no player in the domain, owner in Overworld
+ok all nine domain chunks are actually loaded from Overworld
+ok production credited across dimensions in Overworld (chest 0 -> 1)
+ok an offline owner's mill stays idle even inside a loaded chunk
+ok shift-use enters shared domain
+ok sneak at activation keeps the nearby mill behind
+ok client has moved machine in dimension
+ok logout removed all nine tickets before saving player
+ok logging in renewed just the owner tickets
+ok saved inside correct dimension
+ok persistent unique plots
+ok no reinitialization or lost inventory on relog
+ok void recovery
+ok return to original overworld site
+ok key not consumed
+ok owner in Nether
+ok nine ticking tickets with no player in the domain, owner in Nether
+ok all nine domain chunks are actually loaded from Nether
+ok production credited across dimensions in Nether (chest 4 -> 5)
+ok an offline owner's mill stays idle even inside a loaded chunk
+ok owner in End
+ok nine ticking tickets with no player in the domain, owner in End
+ok all nine domain chunks are actually loaded from End
+ok production credited across dimensions in End (chest 5 -> 6)
+ok an offline owner's mill stays idle even inside a loaded chunk
+ok owner back at home before closing
+PASS domain
+
+=== layout ===
+ok refused to scatter machines into unrelated gaps
+ok failed preflight left stack member 0 intact
+ok failed preflight left stack member 1 intact
+ok failed preflight left stack member 2 intact
+ok failed preflight left stack member 3 intact
+ok failed preflight left stack member 4 intact
+ok failed preflight left stack member 5 intact
+ok failed preflight left stack member 6 intact
+ok ordinary protection hook can veto the whole transfer
+ok one transaction migrates seven mills, result 7 from 7
+ok seven mills, obstacle unchanged
+ok identity, payload and XYZ vector 0
+ok identity, payload and XYZ vector 1
+ok identity, payload and XYZ vector 2
+ok identity, payload and XYZ vector 3
+ok identity, payload and XYZ vector 4
+ok identity, payload and XYZ vector 5
+ok identity, payload and XYZ vector 6
+ok clear output below bottom row
+PASS layout
+
+=== score ===
+ok isolated null audio device
+ok paid powers before the ritual
+ok in the shared domain
+ok ordinary right click places without auto-start
+ok right-click opens trial and consumes exactly one core
+stream mcmod:music.meridian.prepare gain 0.5
+ok one music stream mcmod:music.meridian.prepare after 1 trial starts
+ok one personal final boss
+ok five-minute reset and no carried skills 5969
+ok wallet and all equipment sealed
+ok frozen balance and no inventory data leaks
+ok sleep immunity
+ok normal building and plot ownership in trial
+ok transmission reset to x1
+ok physical crafting table by landing
+ok works without any factory
+ok autosave stores original progress for crash recovery
+ok saved bag and refined sword are lossless
+ok four final echoes
+ok owner defeated entity.mcmod.clock_echo 5
+ok owner defeated entity.mcmod.trial_hunter 5
+ok owner defeated entity.mcmod.clock_echo 5
+ok owner defeated entity.mcmod.clock_shard 5
+ok last echo wakes clock before music change
+stream mcmod:music.meridian.battle gain 0.66
+ok one music stream mcmod:music.meridian.battle after 2 trial starts
+stream mcmod:music.meridian.prepare gain 0.5
+ok one music stream mcmod:music.meridian.prepare after 3 trial starts
+ok music slider mutes the trial
+stream mcmod:music.meridian.prepare gain 0.5
+ok one music stream mcmod:music.meridian.prepare after 4 trial starts
+stream mcmod:music.meridian.prepare gain 0.5
+ok one music stream mcmod:music.meridian.prepare after 5 trial starts
+ok music resumes streaming on resource reload
+stream mcmod:music.meridian.finale gain 0.7
+ok one music stream mcmod:music.meridian.finale after 6 trial starts
+ok trial exits during second track
+stream minecraft:music.game gain 1.0
+ok one physical music channel throughout all switches and reload
+ok no trial music after exit
+ok vanilla music selection restored
+PASS score
+
+=== Packaged meridian ===
+ok non-op survival
+ok valid slot 8
+ok saved demo is inside its own factory
+ok ready core and materials for a second attempt
+ok owner BlockPos{x=-11, y=66, z=-1}
+ok owner BlockPos{x=-11, y=66, z=-6}
+ok owner BlockPos{x=-11, y=66, z=-2}
+ok owner BlockPos{x=-11, y=66, z=-7}
+ok owner BlockPos{x=-11, y=66, z=-8}
+ok owner BlockPos{x=-11, y=66, z=-3}
+ok owner BlockPos{x=-11, y=66, z=-4}
+ok owner BlockPos{x=-11, y=66, z=-5}
+ok owner BlockPos{x=-11, y=66, z=17}
+ok owner BlockPos{x=-11, y=66, z=22}
+ok owner BlockPos{x=-11, y=66, z=20}
+ok owner BlockPos{x=-11, y=66, z=21}
+ok owner BlockPos{x=-11, y=66, z=16}
+ok owner BlockPos{x=-11, y=66, z=19}
+ok owner BlockPos{x=-11, y=66, z=18}
+ok owner BlockPos{x=-11, y=66, z=23}
+ok owner BlockPos{x=8, y=66, z=25}
+ok owner BlockPos{x=26, y=66, z=-1}
+ok owner BlockPos{x=26, y=66, z=-5}
+ok owner BlockPos{x=26, y=66, z=-4}
+ok owner BlockPos{x=26, y=66, z=-8}
+ok owner BlockPos{x=26, y=66, z=-3}
+ok owner BlockPos{x=26, y=66, z=-7}
+ok owner BlockPos{x=26, y=66, z=-2}
+ok owner BlockPos{x=26, y=66, z=-6}
+ok owner BlockPos{x=26, y=66, z=21}
+ok owner BlockPos{x=26, y=66, z=18}
+ok owner BlockPos{x=26, y=66, z=20}
+ok owner BlockPos{x=26, y=66, z=19}
+ok owner BlockPos{x=26, y=66, z=23}
+ok owner BlockPos{x=26, y=66, z=16}
+ok owner BlockPos{x=26, y=66, z=22}
+ok owner BlockPos{x=26, y=66, z=17}
+ok 33 active owned mills on nine chunks
+ok arrival lamp
+ok initial aim hits central floor
+ok holding mouse places only, no accidental activation
+ok actual second click and first reset on the packed mod
+ok packed trial starts at x1 before the first wave
+ok packed trial places a vanilla workbench
+ok workshop visible, equipment sealed
+ok exit restores original progress, exactly one core spent
+ok renamed enchanted demo sword survived
+PASS mode 8
+
+=== Packaged armory ===
+ok non-op survival
+ok valid slot 6
+ok equipped full II armor + 8 production lines
+ok 3 backpack tiers
+ok 8 working lines and matching owners, 303 items
+ok 27 pieces of gear
+ok server chunk still cut after import
+ok armory kit, key, food, bag page 8
+ok client sync stored cuts
+ok M switches 3 by 3
+ok G works in armory
+ok K opens abilities
+ok unlocked night vision starts off
+ok Alt opens radial wheel
+ok one tier III batch credits exactly 32 XP in player HUD
+ok actual G recipe used two diamonds from last page
+ok 8 working lines and matching owners, 331 items
+ok stock rises while wearing tier II
+ok key equipped on client
+ok one use starts the moving boundary
+ok one use enters freshly added dimension
+ok all 8 transferred and no original chest removed
+ok dimension registered for old world
+ok 8 client-visible mills on new island
+ok domain return from old save
+PASS mode 6
+
+=== Packaged outpost ===
+ok non-op survival
+ok valid slot 5
+ok player on outpost deck
+ok saved arm and threat
+ok equipment and max HP
+ok 8 working lines and matching owners, 332 items
+ok test subject in scratch world
+ok new creeper scaled to threat 6
+ok test subject in scratch world
+ok command control remains vanilla
+ok no free powers on old map
+ok bought blink only
+ok both creepers detonated
+ok glass survived buffed blast 4/4, vanilla control 0/4
+ok R blinks from deck
+ok gravity landed on arena
+ok real production and dust after reload
+ok 8 working lines and matching owners, 360 items
+ok stock rises after restart
+ok automatic pursuit after previous save import, rank 6, 2 nearby
+ok G opens packaged jar
+ok hunters track THIS player without acceptance
+ok live portal
+ok used outpost portal
+ok a built Nether portal does not skip exploration
+ok built portal opens the Stage 6 arm upgrade independently of survey
+ok safe Nether arrival
+PASS mode 5
+
+=== Packaged trailhead ===
+ok non-op survival
+ok valid slot 0
+ok fresh character
+ok normal seed on grass
+ok first real 1/64 with attack held
+ok release freezes first chip
+ok G panel
+PASS mode 0
